@@ -92,9 +92,9 @@ e descrição das abstrações fundamentais do sistema de software e seus relaci
 >3. _Implementação e Teste unitário_.  Durante esse estágio, o projeto do software é desenvolvido como um conjunto de programas ou unidades 
 de programa. O teste unitário envolve a verificação de que cada unidade atenda a sua especificação.
 
-[cascata]
 
 
+![cascata](cascata)
 
 
 ### **Requisitos de Software e Engenharia de Requisitos**
