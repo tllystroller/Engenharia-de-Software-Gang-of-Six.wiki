@@ -76,7 +76,7 @@ desenvolvido como uma série de versões (incrementos), de maneira que cada vers
 de componentes reusáveis. O processo de desenvolvimento do sistema concentra-se na integração desses
 componentes em um sistema já existente em vez de desenvolver um sistema a partir do zero.
 
-### * Modelo em Cascata
+ * Modelo em Cascata
 
 
 
