@@ -39,7 +39,12 @@ Fonte:*Engenharia Software Sommerville 9ª edição*
 
 ### **Etapas e Processos de Desenvolvimento**
 
-Text here
+>Um modelo de processo de Software é uma representação simplificada de um processo de Software.. Cada modelo representa uma perspectiva particular de um processo e, portanto, fornece
+informações parciais sobre ele. Por exemplo, um modelo de atividade do processo pode mostrar as atividades
+e sua sequência, mas não mostrar os papéis das pessoas envolvidas. Nesta seção, apresento uma série de modelos gerais de processos (algumas vezes, chamados ‘paradigmas de processo’) a partir de uma perspectiva de sua arquitetura. Ou seja, nós vemos um framework do processo, mas não vemos os detalhes de suas atividades específicas.
+>Esses modelos genéricos não são descrições definitivas dos processos de software. Pelo contrário, são abstrações que podem ser usadas para explicar diferentes abordagens de desenvolvimento de software. Você pode
+vê-los como frameworks de processos que podem ser ampliados e adaptados para criar processos de engenharia
+de software mais específicos.
 
 ### **Modelos de processos de Software**
 
