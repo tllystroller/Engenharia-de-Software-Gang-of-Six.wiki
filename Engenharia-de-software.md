@@ -63,12 +63,9 @@ Fonte:*Engenharia Software Sommerville 9ª edição*
 ***
 ### **Modelos de processos de Software**
 
->Um modelo de processo de Software é uma representação simplificada de um processo de Software.. Cada modelo representa uma perspectiva particular de um processo e, portanto, fornece
-informações parciais sobre ele. Por exemplo, um modelo de atividade do processo pode mostrar as atividades
+>Um modelo de processo de Software é uma representação simplificada de um processo de Software. Cada modelo representa uma perspectiva particular de um processo e, portanto, fornece informações parciais sobre ele. Por exemplo, um modelo de atividade do processo pode mostrar as atividades
 e sua sequência, mas não mostrar os papéis das pessoas envolvidas. Nesta seção, apresento uma série de modelos gerais de processos (algumas vezes, chamados ‘paradigmas de processo’) a partir de uma perspectiva de sua arquitetura. Ou seja, nós vemos um framework do processo, mas não vemos os detalhes de suas atividades específicas.
->Esses modelos genéricos não são descrições definitivas dos processos de software. Pelo contrário, são abstrações que podem ser usadas para explicar diferentes abordagens de desenvolvimento de software. Você pode
-vê-los como frameworks de processos que podem ser ampliados e adaptados para criar processos de engenharia
-de software mais específicos.
+>Esses modelos genéricos não são descrições definitivas dos processos de software. Pelo contrário, são abstrações que podem ser usadas para explicar diferentes abordagens de desenvolvimento de software. Você pode vê-los como frameworks de processos que podem ser ampliados e adaptados para criar processos de engenharia de software mais específicos.
 >Os modelos de processos aqui abordados são:
 >1. Modelo em Cascata. Esse modelo considera as atividades fundamentais do processo de especificação, desenvolvimento, 
 validação e evolução, e representa cada uma delas como fases distintas, como: especificação de requisitos, projeto de software, 
@@ -78,6 +75,10 @@ desenvolvido como uma série de versões (incrementos), de maneira que cada vers
 >3. Engenharia de Software orientada a reuso.  Essa abordagem é baseada na existência de um número significativo
 de componentes reusáveis. O processo de desenvolvimento do sistema concentra-se na integração desses
 componentes em um sistema já existente em vez de desenvolver um sistema a partir do zero.
+
+###***Modelo em Cascata**
+
+
 
 
 ### **Requisitos de Software e Engenharia de Requisitos**
