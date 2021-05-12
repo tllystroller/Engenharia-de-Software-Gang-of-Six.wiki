@@ -83,13 +83,13 @@ esse modelo é conhecido como ‘modelo em cascata’, ou ciclo de vida de softw
 >O modelo em cascata é um exemplo de um processo dirigido a planos — em princípio, você deve planejar e
 programar todas as atividades do processo antes de começar a trabalhar nelas.
 Os principais estágios do modelo em cascata refletem diretamente as atividades fundamentais do desenvolvimento:
-1. _Análise e definição de requisitos_.  Os serviços, restrições e metas do sistema são estabelecidos por meio de
+>1. _Análise e definição de requisitos_.  Os serviços, restrições e metas do sistema são estabelecidos por meio de
 consulta aos usuários. Em seguida, são definidos em detalhes e funcionam como uma especificação do
 sistema.
-2. _Projeto de Sistema e Software_. O processo de projeto de sistemas aloca os requisitos tanto para sistemas de hardware 
+>2. _Projeto de Sistema e Software_. O processo de projeto de sistemas aloca os requisitos tanto para sistemas de hardware 
 como para sistemas de software, por meio da definição de uma arquitetura geral do sistema. O projeto de software envolve identificação
 e descrição das abstrações fundamentais do sistema de software e seus relacionamentos.
-3. _Implementação e Teste unitário_.  Durante esse estágio, o projeto do software é desenvolvido como um conjunto de programas ou unidades 
+>3. _Implementação e Teste unitário_.  Durante esse estágio, o projeto do software é desenvolvido como um conjunto de programas ou unidades 
 de programa. O teste unitário envolve a verificação de que cada unidade atenda a sua especificação.
 
 
