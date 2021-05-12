@@ -77,6 +77,20 @@ de componentes reusáveis. O processo de desenvolvimento do sistema concentra-se
 componentes em um sistema já existente em vez de desenvolver um sistema a partir do zero.
 
  * Modelo em Cascata
+>O primeiro modelo do processo de desenvolvimento de software a ser publicado foi derivado de processos mais gerais da 
+engenharia de sistemas (ROYCE, 1970). Esse modelo é ilustrado na Figura 2.1. Por causa do encadeamento entre uma fase e outra, 
+esse modelo é conhecido como ‘modelo em cascata’, ou ciclo de vida de software.
+>O modelo em cascata é um exemplo de um processo dirigido a planos — em princípio, você deve planejar e
+programar todas as atividades do processo antes de começar a trabalhar nelas.
+Os principais estágios do modelo em cascata refletem diretamente as atividades fundamentais do desenvolvimento:
+1. _Análise e definição de requisitos_.  Os serviços, restrições e metas do sistema são estabelecidos por meio de
+consulta aos usuários. Em seguida, são definidos em detalhes e funcionam como uma especificação do
+sistema.
+2. _Projeto de Sistema e Software_. O processo de projeto de sistemas aloca os requisitos tanto para sistemas de hardware 
+como para sistemas de software, por meio da definição de uma arquitetura geral do sistema. O projeto de software envolve identificação
+e descrição das abstrações fundamentais do sistema de software e seus relacionamentos.
+3. _Implementação e Teste unitário_.  Durante esse estágio, o projeto do software é desenvolvido como um conjunto de programas ou unidades 
+de programa. O teste unitário envolve a verificação de que cada unidade atenda a sua especificação.
 
 
 
