@@ -34,7 +34,7 @@ software e desenvolvimento de ferramentas, métodos e teorias para apoiar a prod
 ><br>3.Validação de software, em que o software é verificado para garantir que é o que o cliente quer.
 ><br>4.Evolução de software, em que o software é modificado para refletir a mudança de requisitos do cliente e do mercado.
 
-Fonte: *Engenharia Software Sommerville*
+Fonte: *Engenharia Software Sommerville 9ª edição *
 ***
 
 ### **Etapas e Processos de Desenvolvimento**
