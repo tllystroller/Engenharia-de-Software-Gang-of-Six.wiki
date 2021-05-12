@@ -8,7 +8,8 @@
 **1. O que é Engenharia de Software**
 
     Engenharia de Software é uma disciplina de Engenharia cujo o foco está em todos os aspectos da produção de software, desde os estágios iniciais da especificação do sistema até sua manutenção, quando o sistema já está sendo usado. Há dias expressões importantes nessa definição:
-   1.Disciplina de Engenharia.  
+
+
 
 
 
