@@ -181,3 +181,10 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 >Existem diversas técnicas para realizar o levantamento dos requisitos, tais como Joint Application Development (JAD), prototipação, entrevista, questionário, observação, Implantação da Função de Qualidade (IFQ), casos de uso e pontos de vista. 
 
 >Como um exemplo, na técnica de entrevista, o analista formula questões para os usuários sobre o sistema que eles usam e o sistema a ser desenvolvido. As entrevistas são úteis para se obter um entendimento geral sobre o que os usuários fazem, como eles irão interagir com o sistema e quais as dificuldades que enfrentam com os sistemas atuais. Como um outro exemplo, na prototipação, o analista e o usuário definem os objetivos gerais e um protótipo é criado e apresentado ao cliente. Esse processo pode ocorrer por diversas vezes, até que seja satisfeita a necessidade do usuário. 
+
+**Documentação de Requisitos**
+>Logo após a Etapa de Levantamento e análise de requisitos vem a criação da documentação de requisitos, que, segundo Pressman (2006, p. 120), pode ser um documento escrito, um modelo gráfico, ou método formal, um protótipo ou qualquer combinação desses documentos.
+
+>Pressman (2006, p. 120) também sugere uma padronização na criação dos documentos de requisitos, para estabelecer uma consistência na especificação a ser criada, no entanto tal padronização é mais indicada para projetos de escala maior, já que em projetos de pequena e média escala pode ser necessária uma flexibilização.
+
+>A especificação é o documento de trabalho que servirá com referência para as demais atividades atividades da engenharia de software. O documento contém informações sobre o que o sistema deve fazer, quais as necessidades reais e quais restrições existem para que o software seja desenvolvido.
