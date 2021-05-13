@@ -82,7 +82,7 @@ programar todas as atividades do processo antes de começar a trabalhar nelas.
 Os principais estágios do modelo em cascata refletem diretamente as atividades fundamentais do desenvolvimento:<br/>
 <div align="center">
 
-![imagem](https://www.researchgate.net/publication/325095424/figure/fig1/AS:625272382578688@1526087961797/Figura-1-Modelo-cascata-apresentado-por-Sommerville-2011.png)<br/>
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/Figura-1-Modelo-cascata-apresentado-por-Sommerville-2011.png?raw=true)<br/>
 
 </div>
 
@@ -105,7 +105,7 @@ e descrição das abstrações fundamentais do sistema de software e seus relaci
 >O desenvolvimento incremental é baseado na ideia de desenvolver uma implementação inicial, expô-la aos comentários dos usuários e continuar por meio da criação de várias versões até que um sistema adequado seja desenvolvido. Atividades de especificação, desenvolvimento e validação são intercaladas, e não separadas, com rápido feedback entre todas as atividades.<br/>
 <div align="center">
 
-![imagem](https://miro.medium.com/max/700/0*HyTug4xSP3_lYYX9)<br/>
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/Modelo%20Incremental.png?raw=true)<br/>
 
 </div>
 
@@ -135,9 +135,12 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 >1. Web services desenvolvidos de acordo com os padrões de serviço e que estão disponíveis para invocação remota.
 >2. Coleções de objetos que são desenvolvidas como um pacote a ser integrado com um framework de componentes, como .NET ou J2EE.
 >3. Sistemas de software stand-alone configurados para uso em um ambiente particular.
->Engenharia de software orientada a reúso tem a vantagem óbvia de reduzir a quantidade de software a ser desenvolvido e, assim, reduzir os custos e riscos. Geralmente, também proporciona a entrega mais rápida do software. No entanto, compromisos com os requisitos são inevitáveis, e isso pode levar a um sistema que não atende às reais necessidades dos usuários. Além disso, algum controle sobre a evolução do sistema é perdido, pois as novas versões dos componentes reusáveis não estão sob o controle da organização que os está utilizando.
+>Engenharia de software orientada a reúso tem a vantagem óbvia de reduzir a quantidade de software a ser desenvolvido e, assim, reduzir os custos e riscos. Geralmente, também proporciona a entrega mais rápida do software. No entanto, compromisos com os requisitos são inevitáveis, e isso pode levar a um sistema que não atende às reais necessidades dos usuários. Além disso, algum controle sobre a evolução do sistema é perdido, pois as novas versões dos componentes reusáveis não estão sob o controle da organização que os está utilizando.<br/>
+<div align="center">
 
-(imagem aqui)
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/Engenharia%20de%20software%20orientada%20a%20re%C3%BAso.png?raw=true)<br/>
+
+</div>
 
 
 ### **Requisitos de Software e Engenharia de Requisitos**
@@ -155,8 +158,13 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 
 -  Validação dos requisitos
 
->Ao final dessas atividades, é obtido o documento de requisitos. Siga a imagem de exemplo:
- **(img1 aqui)**
+>Ao final dessas atividades, é obtido o documento de requisitos. Siga a imagem de exemplo:<br/>
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/IMAGEM%20requisitos%20da%20engenharia%20de%20processos.png?raw=true)<br/>
+
+</div>
+
 **Estudo de viabilidade**  
 >A atividade de estudo de viabilidade é o marco inicial para o desenvolvimento do software. É durante essa fase que ocorre uma primeira comunicação entre o cliente e o analista da equipe de desenvolvimento. Os resultados dessa atividade definem se o sistema a ser construído contribui ou não para a organização.<br/>  
 >Durante essa fase, o analista, juntamente com o cliente,  identificam qual o tamanho e a funcionalidade do sistema, realizam um estudo de viabilidade, por fim obtendo um documento denominado de escopo do projeto.<br/> 
@@ -174,8 +182,13 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 >E depois de identificadas todas as informações, é criado o escopo do projeto, que deve ser revisado por todos os participantes. Esse documento deve conter uma recomendação se o sistema deve ou não prosseguir para seu desenvolvimento. Caso ele contribua para os objetivos da organização, é iniciada a fase de levantamento e análise de requisitos, a qual é descrita a seguir.<br/> 
 
 **Levantamento e análise de requisitos** 
->Essa atividade realiza o levantamento das necessidades do usuário, isto é, os requisitos do sistema. Ela visa priorizar e resolver conflitos entre requisitos, pois quando vários usuários participam desse processo, é inevitável que ocorra contradição entre requisitos levantados de usuários distintos. A imagem abaixo exemplifica um modelo comum utilizado nessa fase. 
-**(img 2 aqui)**
+>Essa atividade realiza o levantamento das necessidades do usuário, isto é, os requisitos do sistema. Ela visa priorizar e resolver conflitos entre requisitos, pois quando vários usuários participam desse processo, é inevitável que ocorra contradição entre requisitos levantados de usuários distintos. A imagem abaixo exemplifica um modelo comum utilizado nessa fase.<br/>
+ <div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/ModeloGen%C3%A9ricoEspiralProcessoDeElicitacaoEAnaliseDeRequisitos.png?raw=true)<br/>
+
+</div>
+
 >Durante essa atividade, o analista inicia uma comunicação com o usuário utilizando técnicas para que possa obter o conhecimento das necessidades do usuário. Com as respostas obtidas, é possível identificar quais serviços o sistema deve oferecer, quais as suas restrições, o que é esperado pelo usuário e demais informações, tal como a possibilidade de integração com outros sistemas. 
 
 >Existem diversas técnicas para realizar o levantamento dos requisitos, tais como Joint Application Development (JAD), prototipação, entrevista, questionário, observação, Implantação da Função de Qualidade (IFQ), casos de uso e pontos de vista. 
