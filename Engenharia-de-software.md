@@ -156,7 +156,7 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 -  Validação dos requisitos
 
 >Ao final dessas atividades, é obtido o documento de requisitos. Siga a imagem de exemplo:
- 
+ **(img1 aqui)**
 **Estudo de viabilidade**  
 >A atividade de estudo de viabilidade é o marco inicial para o desenvolvimento do software. É durante essa fase que ocorre uma primeira comunicação entre o cliente e o analista da equipe de desenvolvimento. Os resultados dessa atividade definem se o sistema a ser construído contribui ou não para a organização.<br/>  
 >Durante essa fase, o analista, juntamente com o cliente,  identificam qual o tamanho e a funcionalidade do sistema, realizam um estudo de viabilidade, por fim obtendo um documento denominado de escopo do projeto.<br/> 
@@ -175,7 +175,7 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 
 **Levantamento e análise de requisitos** 
 >Essa atividade realiza o levantamento das necessidades do usuário, isto é, os requisitos do sistema. Ela visa priorizar e resolver conflitos entre requisitos, pois quando vários usuários participam desse processo, é inevitável que ocorra contradição entre requisitos levantados de usuários distintos. A imagem abaixo exemplifica um modelo comum utilizado nessa fase. 
-
+**(img 2 aqui)**
 >Durante essa atividade, o analista inicia uma comunicação com o usuário utilizando técnicas para que possa obter o conhecimento das necessidades do usuário. Com as respostas obtidas, é possível identificar quais serviços o sistema deve oferecer, quais as suas restrições, o que é esperado pelo usuário e demais informações, tal como a possibilidade de integração com outros sistemas. 
 
 >Existem diversas técnicas para realizar o levantamento dos requisitos, tais como Joint Application Development (JAD), prototipação, entrevista, questionário, observação, Implantação da Função de Qualidade (IFQ), casos de uso e pontos de vista. 
