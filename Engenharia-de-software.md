@@ -4,8 +4,6 @@
 3. Modelos de processos de Software.
 4. Requisitos de Software e Engenharia de Requisitos.
 
-<h1> TE AMO<h1/>
-
 ### **O que é Engenharia de Software?**
 
 >Engenharia de software é uma disciplina de engenharia cujo foco está em todos os aspectos da produção de
