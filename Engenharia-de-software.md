@@ -218,5 +218,6 @@ Fonte:*Engenharia Software Sommerville 9ª edição*
 > Na prototipação os requisitos são levantados e apresentados em telas para o cliente, tornando fácil a compreensão do sistema a ser desenvolvido, a prototipação é utilizada pois muitas vezes é difícil para o usuário entender as funcionalidades do sistema apenas pela documentação escrita.
 
 > Após a validação dos requisitos, é criado o documento de requisitos, o qual contém todas as informações necessárias para o desenvolvimento do sistema.<br/>
+
 Fonte:*Engenharia Software Sommerville 9ª edição*
 ***
