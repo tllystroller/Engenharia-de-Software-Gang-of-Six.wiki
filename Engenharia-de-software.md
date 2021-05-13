@@ -135,7 +135,7 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 >1. Web services desenvolvidos de acordo com os padrões de serviço e que estão disponíveis para invocação remota.
 >2. Coleções de objetos que são desenvolvidas como um pacote a ser integrado com um framework de componentes, como .NET ou J2EE.
 >3. Sistemas de software stand-alone configurados para uso em um ambiente particular.
->Engenharia de software orientada a reúso tem a vantagem óbvia de reduzir a quantidade de software a ser desenvolvido e, assim, reduzir os custos e riscos. Geralmente, também proporciona a entrega mais rápida do software. No entanto, compromisos com os requisitos são inevitáveis, e isso pode levar a um sistema que não atende às reais necessidades dos usuários. Além disso, algum controle sobre a evolução do sistema é perdido, pois as novas versões dos componentes reusáveis não estão sob o controle da organização que os está utilizando.<br/>
+>Engenharia de software orientada a reúso tem a vantagem óbvia de reduzir a quantidade de software a ser desenvolvido e, assim, reduzir os custos e riscos. Geralmente, também proporciona a entrega mais rápida do software. No entanto, compromissos com os requisitos são inevitáveis, e isso pode levar a um sistema que não atende às reais necessidades dos usuários. Além disso, algum controle sobre a evolução do sistema é perdido, pois as novas versões dos componentes reusáveis não estão sob o controle da organização que os está utilizando.<br/>
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/Engenharia%20de%20software%20orientada%20a%20re%C3%BAso.png?raw=true)<br/>
