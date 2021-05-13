@@ -144,6 +144,7 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/Engenharia%20de%20software%20orientada%20a%20re%C3%BAso.png?raw=true)<br/>
 
 </div>
+
 Fonte:*Engenharia Software Sommerville 9ª edição*
 ***
 
