@@ -156,9 +156,8 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 -  Validação dos requisitos
 
 >Ao final dessas atividades, é obtido o documento de requisitos. Siga a imagem de exemplo:
->(vou por uma imagem aqui depois)
-
- **Estudo de viabilidade**  
+ 
+**Estudo de viabilidade**  
 >A atividade de estudo de viabilidade é o marco inicial para o desenvolvimento do software. É durante essa fase que ocorre uma primeira comunicação entre o cliente e o analista da equipe de desenvolvimento. Os resultados dessa atividade definem se o sistema a ser construído contribui ou não para a organização.<br/>  
 >Durante essa fase, o analista, juntamente com o cliente,  identificam qual o tamanho e a funcionalidade do sistema, realizam um estudo de viabilidade, por fim obtendo um documento denominado de escopo do projeto.<br/> 
 >Esse documento (possivelmente) servirá de base para o restante do projeto. É importante deixar claro que todas essas informações estão sujeitas a mudanças, pois a percepção do cliente pode sofrer alterações bem como novas tecnologias podem surgir.<br/> 
