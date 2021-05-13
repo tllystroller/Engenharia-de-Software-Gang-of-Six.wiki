@@ -20,7 +20,7 @@ técnicos do desenvolvimento de software. Ela também inclui atividades como ger
 software e desenvolvimento de ferramentas, métodos e teorias para apoiar a produção de software.<br/>
 > <h5> Engenharia de software é importante por dois motivos:<h5/>
 >1. Cada vez mais, indivíduos e sociedades dependem dos sistemas de software avançados.Temos de ser capazes
->de produzir sistemas confiáveis econômica e rapidamente.<br>
+>de produzir sistemas confiáveis econômico e rapidamente.<br>
 ><br>2.Geralmente é mais barato, a longo prazo, usar métodos e técnicas da engenharia de software para sistemas
 >de software, em vez de simplesmente escrever os programas como se fossem algum projeto pessoal. Para a
 >maioria dos sistemas, a maior parte do custo é mudar o software depois que ele começa a ser usado.<br/>
@@ -39,7 +39,7 @@ Fonte:*Engenharia Software Sommerville 9ª edição*
 
 >Digamos que para o desenvolvimento de softwares, existe alguns processos que ocorre em algumas etapas, como análise ou projetos, codificação, testes, implantação, treinamento e manutenção. Mas claro que pode sofrer variação, vai depender do caso, porem de maneira geral o processo de desenvolvimento estará relacionadas as etapas logo abaixo.<br/>
 > <h5> Projeto ou Análise:<h5/>
->O projeto é a parte central do sistema, basicamente é onde que será definido o que, como, quando e porque será feito algo. Além disso, também são realizados são diversos tipos de análises, prototipação, desenhos de cenários, diagramas e outras representações para tentar aproximar ao máximo a expectativa e o resultado final do sistema.<br/>
+>O projeto é a parte central do sistema, basicamente é onde que será definido o que, como, quando e porque será feito algo. Além disso, também são realizados diversos tipos de análises, prototipação, desenhos de cenários, diagramas e outras representações para tentar aproximar ao máximo a expectativa e o resultado final do sistema.<br/>
 >Diversas metodologias ou paradigmas de projeto podem ser usados, sendo que atualmente, é bem possível que o paradigma mais adequado seja a Análise Orientada a Objeto.<br/>
 > <h5> Codificação:<h5/>
 >É uma atividade subordinada no projeto. Ela pode ser vista como o próprio desenvolvimento dito. Pois são escritas varias linhas de código que fazem a ligação direta do sistema com o BD (banco de dados) e outros dispositivos, que por fim geram os resultados que foi anteriormente especificado no projeto.<br/>
@@ -51,7 +51,7 @@ Fonte:*Engenharia Software Sommerville 9ª edição*
 * Qual o perfil da pessoa que irá testar: amador, experiente, usuário, etc;
 * Se o procedimento deverá ser repetido com variações de dados;
 * Enfim, entre outros.
->Após os testes serem feitos, deverá ter um relatório com os resultados (quando os testes foram feitos, quem fez e se o resultado gerado foi positivo ou negativo, além de satisfazer os critério impostos do projeto.<br/>  
+>Após os testes serem feitos, deverá ter um relatório com os resultados quando os testes foram feitos, quem fez e se o resultado gerado foi positivo ou negativo, além de satisfazer os critério impostos do projeto.<br/>  
 > <h5> Implantação e treinamento:<h5/>
 >Em muitos casos é uma etapa dolorosa do processo de desenvolvimento de sistemas, ela é feita depois da aprovação nos testes, onde o sistema deverá ser implantado (colocar em produção). Ela se torna de fato (complicada), pois implicam movimentar pessoas, softwares, componentes hardwares, e em muitos casos com a empresa funcionando. E dependendo do tamanho e do tipo do sistema desenvolvido é necessário definir momentos certos para a implementação (pois como movimentam muita coisa, tem que se definir estrategicamente para não provocar muito impacto nos procedimentos da empresa).<br/>
 >É aqui, paralela a ela, que temos a etapa de *treinamento* que consiste em apresentar o novo sistema aos usuários, além de dar auxílios nas tarefas que cada um irá fazer.<br/>
@@ -76,19 +76,24 @@ componentes em um sistema já existente em vez de desenvolver um sistema a parti
 
  * Modelo em Cascata
 >O primeiro modelo do processo de desenvolvimento de software a ser publicado foi derivado de processos mais gerais da 
-engenharia de sistemas (ROYCE, 1970). Esse modelo é ilustrado na Figura 2.1. Por causa do encadeamento entre uma fase e outra, 
-esse modelo é conhecido como ‘modelo em cascata’, ou ciclo de vida de software.
+engenharia de sistemas (ROYCE, 1970). Por causa do encadeamento entre uma fase e outra,esse modelo é conhecido como ‘modelo em cascata’, ou ciclo de vida de software.
 >O modelo em cascata é um exemplo de um processo dirigido a planos — em princípio, você deve planejar e
 programar todas as atividades do processo antes de começar a trabalhar nelas.
-Os principais estágios do modelo em cascata refletem diretamente as atividades fundamentais do desenvolvimento:
+Os principais estágios do modelo em cascata refletem diretamente as atividades fundamentais do desenvolvimento:<br/>
+<div align="center">
+
+![imagem](https://www.researchgate.net/publication/325095424/figure/fig1/AS:625272382578688@1526087961797/Figura-1-Modelo-cascata-apresentado-por-Sommerville-2011.png)<br/>
+
+</div>
+
 >1. **_Análise e definição de requisitos_**.  Os serviços, restrições e metas do sistema são estabelecidos por meio de
-consulta aos usuários. Em seguida, são definidos em detalhes e funcionam como uma especificação do sistema.
->2. **_Projeto de Sistema e Software_**. O processo de projeto de sistemas aloca os requisitos tanto para sistemas de hardware 
+consulta aos usuários. Em seguida, são definidos em detalhes e funcionam como uma especificação do sistema.<br/>
+>2. **_Projeto de Sistema e Software_**.  O processo de projeto de sistemas aloca os requisitos tanto para sistemas de hardware 
 como para sistemas de software, por meio da definição de uma arquitetura geral do sistema. O projeto de software envolve identificação
-e descrição das abstrações fundamentais do sistema de software e seus relacionamentos.
->3. **_Implementação e Teste unitário_**.  Durante esse estágio, o projeto do software é desenvolvido como um conjunto de programas ou unidades de programa. O teste unitário envolve a verificação de que cada unidade atenda a sua especificação.
->4. **_Integração e testes de Sistema_**. As unidades individuais do programa ou programas são integradas e testadas como um sistema completo para assegurar que os requisitos do software tenham sido atendidos. Após o teste, o sistema de software é entregue ao cliente.
->5. **_Operação e Manutenção_**. Normalmente (embora não necessariamente), essa é a fase mais longa do ciclo de vida. O sistema é instalado e colocado em uso. A manutenção envolve a correção de erros que não foram descobertos em estágios iniciais do ciclo de vida, com melhora da implementação das unidades do sistema e ampliação de seus serviços em resposta às descobertas de novos requisitos.
+e descrição das abstrações fundamentais do sistema de software e seus relacionamentos.<br/>
+>3. **_Implementação e Teste unitário_**.  Durante esse estágio, o projeto do software é desenvolvido como um conjunto de programas ou unidades de programa. O teste unitário envolve a verificação de que cada unidade atenda a sua especificação.<br/>
+>4. **_Integração e testes de Sistema_**.  As unidades individuais do programa ou programas são integradas e testadas como um sistema completo para assegurar que os requisitos do software tenham sido atendidos. Após o teste, o sistema de software é entregue ao cliente.<br/>
+>5. **_Operação e Manutenção_**.  Normalmente (embora não necessariamente), essa é a fase mais longa do ciclo de vida. O sistema é instalado e colocado em uso. A manutenção envolve a correção de erros que não foram descobertos em estágios iniciais do ciclo de vida, com melhora da implementação das unidades do sistema e ampliação de seus serviços em resposta às descobertas de novos requisitos.
 >Em princípio, o resultado de cada estágio é a aprovação de um ou mais documentos (‘assinados’). O estágio seguinte não deve ser iniciado até que a fase anterior seja concluída. Na prática, esses estágios se sobrepõem e alimentam uns aos outros de informações. Durante o projeto, os problemas com os requisitos são identificados; durante a codificação, problemas de projeto são encontrados e assim por diante. O processo de software não é um modelo linear simples, mas envolve o feedback de uma fase para outra. Assim, os documentos produzidos em cada fase podem ser modificados para refletirem as alterações feitas em cada um deles.
 >Por causa dos custos de produção e aprovação de documentos, as iterações podem ser dispendiosas e envolver significativo retrabalho. Assim, após um pequeno número de iterações, é normal se congelarem partes do desenvolvimento, como a especificação, e dar-se continuidade aos estágios posteriores de desenvolvimento. A solução dos problemas fica para mais tarde, ignorada ou programada, quando possível. Esse congelamento prematuro dos requisitos pode significar que o sistema não fará o que o usuário quer. Também pode levar a sistemas mal estruturados, quando os problemas de projeto são contornados por artifícios de implementação.
 >Durante o estágio final do ciclo de vida (operação e manutenção), o software é colocado em uso. Erros e omissões nos requisitos originais do software são descobertos. Os erros de programa e projeto aparecem e são identificadas novas necessidades funcionais. O sistema deve evoluir para permanecer útil. Fazer essas alterações (manutenção do software) pode implicar repetição de estágios anteriores do processo.
@@ -96,11 +101,13 @@ e descrição das abstrações fundamentais do sistema de software e seus relaci
 >Em princípio, o modelo em cascata deve ser usado apenas quando os requisitos são bem compreendidos e pouco provavelmente venham a ser radicalmente alterados durante o desenvolvimento do sistema. No entanto, o modelo em cascata reflete o tipo de processo usado em outros projetos de engenharia. Como é mais fácil usar um modelo de gerenciamento comum para todo o projeto, processos de software baseados no modelo em cascata ainda são comumente utilizados.
 >Uma variação importante do modelo em cascata é o desenvolvimento formal de um sistema, em que se cria um modelo matemático de uma especificação do sistema. Esse modelo é então refinado, usando transformações matemáticas que preservam sua consistência, em código executável. Partindo do pressuposto de que suas transformações matemáticas estão corretas, você pode, portanto, usar um forte argumento de que um programa gerado dessa forma é consistente com suas especificações.
 >Processos baseados em transformações formais são geralmente usados apenas no desenvolvimento de sistemas críticos de segurança ou de proteção. Eles exigem conhecimentos especializados. Para a maioria dos sistemas, esse processo não oferece custo-benefício significativo sobre outras abordagens para o desenvolvimento de sistemas.<br/>
-![imagem](https://www.researchgate.net/publication/325095424/figure/fig1/AS:625272382578688@1526087961797/Figura-1-Modelo-cascata-apresentado-por-Sommerville-2011.png)<br/>
 * Desenvolvimento incremental
->O desenvolvimento incremental é baseado na ideia de desenvolver uma implementação inicial, expô-la aos comentários dos usuários e continuar por meio da criação de várias versões até que um sistema adequado seja desenvolvido. Atividades de especificação, desenvolvimento e validação são intercaladas, e não separadas, com rápido feedback entre todas as atividades.
+>O desenvolvimento incremental é baseado na ideia de desenvolver uma implementação inicial, expô-la aos comentários dos usuários e continuar por meio da criação de várias versões até que um sistema adequado seja desenvolvido. Atividades de especificação, desenvolvimento e validação são intercaladas, e não separadas, com rápido feedback entre todas as atividades.<br/>
+<div align="center">
 
-(imagem aqui)
+![imagem](https://miro.medium.com/max/700/0*HyTug4xSP3_lYYX9)<br/>
+
+</div>
 
 >Desenvolvimento incremental de software, que é uma parte fundamental das abordagens ágeis, é melhor do que uma abordagem em cascata para a maioria dos sistemas de negócios, e-commerce e sistemas pessoais. Desenvolvimento incremental reflete a maneira como resolvemos os problemas. Raramente elaboramos uma completa solução do problema com antecedência; geralmente movemo-nos passo a passo em direção a uma solução, recuando quando percebemos que cometemos um erro. Ao desenvolver um software de forma incremental, é mais barato e mais fácil fazer mudanças no software durante seu desenvolvimento.
 >Cada incremento ou versão do sistema incorpora alguma funcionalidade necessária para o cliente. Frequentemente, os incrementos iniciais incluem a funcionalidade mais importante ou mais urgente. Isso significa que o cliente pode avaliar o sistema em um estágio relativamente inicial do desenvolvimento para ver se ele oferece o que foi requisitado. Em caso negativo, só o incremento que estiver em desenvolvimento no momento precisará ser
@@ -152,33 +159,20 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 >(vou por uma imagem aqui depois)
 
  **Estudo de viabilidade**  
->A atividade de estudo de viabilidade é o marco inicial para o desenvolvimento do software. É durante essa fase que ocorre uma primeira comunicação entre o cliente e o analista da equipe de desenvolvimento. Os resultados dessa atividade definem se o sistema a ser construído contribui ou não para a organização.  
-
->Durante essa fase, o analista, juntamente com o cliente,  identificam qual o tamanho e a funcionalidade do sistema, realizam um estudo de viabilidade, por fim obtendo um documento denominado de escopo do projeto. 
-
->Esse documento (possivelmente) servirá de base para o restante do projeto. É importante deixar claro que todas essas informações estão sujeitas a mudanças, pois a percepção do cliente pode sofrer alterações bem como novas tecnologias podem surgir. 
-
->Para a obtenção das informações do escopo do projeto, é necessário que várias  perguntas sejam respondidas pelo cliente, por exemplo: 
-
->1. Como a organização se comportaria se esse sistema não fosse implementado?  
-
->2. Quais são os problemas com os processos atuais e como o novo sistema ajudaria a reduzir esses problemas?  
-
->3. Qual será a contribuição direta do sistema para os objetivos e requisitos da empresa?  
-
->4. As informações podem ser transferidas e recebidas de outros sistemas da organização?  
-
->5. O sistema requer tecnologia que ainda não foi usada na organização? 
-
->Após o cliente responder a primeira e segunda questões, o analista terá como determinar qual a importância do sistema para a organização, expondo seu funcionamento para o cliente, de modo que no final o produto solicitado otimize os processos da empresa.  
-
->Já com a resposta da terceira questão será possível ter conhecimento de como o sistema pode contribuir para os objetivos da organização.  
-
->A quarta questão verifica se o software irá realizar comunicação com outros sistemas existentes. Neste caso, uma avaliação de complexidade poderá ser realizada.  
-
->A quinta questão determina em qual tecnologia o sistema será desenvolvido e então verificar o seu uso no ambiente do cliente. 
-
->E depois de identificadas todas as informações, é criado o escopo do projeto, que deve ser revisado por todos os participantes. Esse documento deve conter uma recomendação se o sistema deve ou não prosseguir para seu desenvolvimento. Caso ele contribua para os objetivos da organização, é iniciada a fase de levantamento e análise de requisitos, a qual é descrita a seguir. 
+>A atividade de estudo de viabilidade é o marco inicial para o desenvolvimento do software. É durante essa fase que ocorre uma primeira comunicação entre o cliente e o analista da equipe de desenvolvimento. Os resultados dessa atividade definem se o sistema a ser construído contribui ou não para a organização.<br/>  
+>Durante essa fase, o analista, juntamente com o cliente,  identificam qual o tamanho e a funcionalidade do sistema, realizam um estudo de viabilidade, por fim obtendo um documento denominado de escopo do projeto.<br/> 
+>Esse documento (possivelmente) servirá de base para o restante do projeto. É importante deixar claro que todas essas informações estão sujeitas a mudanças, pois a percepção do cliente pode sofrer alterações bem como novas tecnologias podem surgir.<br/> 
+>Para a obtenção das informações do escopo do projeto, é necessário que várias  perguntas sejam respondidas pelo cliente, por exemplo:<br/> 
+>1. Como a organização se comportaria se esse sistema não fosse implementado?<br/>  
+>2. Quais são os problemas com os processos atuais e como o novo sistema ajudaria a reduzir esses problemas?<br/>  
+>3. Qual será a contribuição direta do sistema para os objetivos e requisitos da empresa?<br/>  
+>4. As informações podem ser transferidas e recebidas de outros sistemas da organização?<br/> 
+>5. O sistema requer tecnologia que ainda não foi usada na organização?   <br/>
+<br> Após o cliente responder a primeira e segunda questões, o analista terá como determinar qual a importância do sistema para a organização, expondo seu funcionamento para o cliente, de modo que no final o produto solicitado otimize os processos da empresa.<br/>  
+>Já com a resposta da terceira questão será possível ter conhecimento de como o sistema pode contribuir para os objetivos da organização.<br/>  
+>A quarta questão verifica se o software irá realizar comunicação com outros sistemas existentes. Neste caso, uma avaliação de complexidade poderá ser realizada.<br/>  
+>A quinta questão determina em qual tecnologia o sistema será desenvolvido e então verificar o seu uso no ambiente do cliente.<br/> 
+>E depois de identificadas todas as informações, é criado o escopo do projeto, que deve ser revisado por todos os participantes. Esse documento deve conter uma recomendação se o sistema deve ou não prosseguir para seu desenvolvimento. Caso ele contribua para os objetivos da organização, é iniciada a fase de levantamento e análise de requisitos, a qual é descrita a seguir.<br/> 
 
 **Levantamento e análise de requisitos** 
 >Essa atividade realiza o levantamento das necessidades do usuário, isto é, os requisitos do sistema. Ela visa priorizar e resolver conflitos entre requisitos, pois quando vários usuários participam desse processo, é inevitável que ocorra contradição entre requisitos levantados de usuários distintos. A imagem abaixo exemplifica um modelo comum utilizado nessa fase. 
