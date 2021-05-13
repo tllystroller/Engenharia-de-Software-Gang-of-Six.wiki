@@ -148,3 +148,57 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 
 ### **Requisitos de Software e Engenharia de Requisitos**
 
+>A engenharia de requisitos tem como objetivo definir a direção do sistema, ou seja, o que sistema deve fazer, quais são as necessidades reais e identificar quais restrições existem para que o software seja desenvolvido. É durante esse processo da engenharia de software que ocorre a comunicação entre o cliente e o analista da equipe de desenvolvimento.  
+
+>Quando ocorre uma má comunicação entre as partes nessa faze, pode acarretar o comprometimento do projeto, causando impacto no custo e prazo de desenvolvimento. No entanto, existem diversas técnicas que são responsáveis em se obter requisitos de maneira mais adequada, as quais iremos abordar neste trabalho.
+
+>O processo de engenharia de requisitos é composto de quatro atividades:  
+
+-  Estudo de viabilidade 
+
+-  Levantamento e análise de requisitos 
+
+-  Documentação dos requisitos  
+
+-  Validação dos requisitos
+
+>Ao final dessas atividades, é obtido o documento de requisitos. Siga a imagem de exemplo:
+>(vou por uma imagem aqui depois)
+
+ **Estudo de viabilidade**  
+>A atividade de estudo de viabilidade é o marco inicial para o desenvolvimento do software. É durante essa fase que ocorre uma primeira comunicação entre o cliente e o analista da equipe de desenvolvimento. De acordo com o livro Sommerville , os resultados dessa atividade definem se o sistema a ser construído contribui ou não para a organização.  
+
+>Durante essa fase, o analista, juntamente com o cliente,  identificam qual o tamanho e a funcionalidade do sistema, realizam um estudo de viabilidade, por fim obtendo um documento denominado de escopo do projeto. 
+
+>Esse documento (possivelmente) servirá de base para o restante do projeto. É importante deixar claro que todas essas informações estão sujeitas a mudanças, pois a percepção do cliente pode sofrer alterações bem como novas tecnologias podem surgir. 
+
+>Para a obtenção das informações do escopo do projeto, é necessário que várias  perguntas sejam respondidas pelo cliente, por exemplo: 
+
+>1. Como a organização se comportaria se esse sistema não fosse implementado?  
+
+>2. Quais são os problemas com os processos atuais e como o novo sistema ajudaria a reduzir esses problemas?  
+
+>3. Qual será a contribuição direta do sistema para os objetivos e requisitos da empresa?  
+
+>4. As informações podem ser transferidas e recebidas de outros sistemas da organização?  
+
+>5. O sistema requer tecnologia que ainda não foi usada na organização? 
+
+>Após o cliente responder a primeira e segunda questões, o analista terá como determinar qual a importância do sistema para a organização, expondo seu funcionamento para o cliente, de modo que no final o produto solicitado otimize os processos da empresa.  
+
+>Já com a resposta da terceira questão será possível ter conhecimento de como o sistema pode contribuir para os objetivos da organização.  
+
+>A quarta questão verifica se o software irá realizar comunicação com outros sistemas existentes. Neste caso, uma avaliação de complexidade poderá ser realizada.  
+
+>A quinta questão determina em qual tecnologia o sistema será desenvolvido e então verificar o seu uso no ambiente do cliente. 
+
+>E depois de identificadas todas as informações, é criado o escopo do projeto, que deve ser revisado por todos os participantes. Esse documento deve conter uma recomendação se o sistema deve ou não prosseguir para seu desenvolvimento. Caso ele contribua para os objetivos da organização, é iniciada a fase de levantamento e análise de requisitos, a qual é descrita a seguir. 
+
+**Levantamento e análise de requisitos** 
+>Essa atividade realiza o levantamento das necessidades do usuário, isto é, os requisitos do sistema. Segundo Sommerville (2007, p. 98), ela visa priorizar e resolver conflitos entre requisitos, pois quando vários usuários participam desse processo, é inevitável que ocorra contradição entre requisitos levantados de usuários distintos. A imagem abaixo exemplifica um modelo comum utilizado nessa fase. 
+
+>Durante essa atividade, o analista inicia uma comunicação com o usuário utilizando técnicas para que possa obter o conhecimento das necessidades do usuário. Com as respostas obtidas, é possível identificar quais serviços o sistema deve oferecer, quais as suas restrições, o que é esperado pelo usuário e demais informações, tal como a possibilidade de integração com outros sistemas. 
+
+>Existem diversas técnicas para realizar o levantamento dos requisitos, tais como Joint Application Development (JAD), prototipação, entrevista, questionário, observação, Implantação da Função de Qualidade (IFQ), casos de uso e pontos de vista. 
+
+>Como um exemplo, na técnica de entrevista, o analista formula questões para os usuários sobre o sistema que eles usam e o sistema a ser desenvolvido. As entrevistas são úteis para se obter um entendimento geral sobre o que os usuários fazem, como eles irão interagir com o sistema e quais as dificuldades que enfrentam com os sistemas atuais. Como um outro exemplo, na prototipação, o analista e o usuário definem os objetivos gerais e um protótipo é criado e apresentado ao cliente. Esse processo pode ocorrer por diversas vezes, até que seja satisfeita a necessidade do usuário. 
