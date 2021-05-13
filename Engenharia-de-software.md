@@ -150,8 +150,7 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 
 >A engenharia de requisitos tem como objetivo definir a direção do sistema, ou seja, o que sistema deve fazer, quais são as necessidades reais e identificar quais restrições existem para que o software seja desenvolvido. É durante esse processo da engenharia de software que ocorre a comunicação entre o cliente e o analista da equipe de desenvolvimento.  
 
->Quando ocorre uma má comunicação entre as partes nessa faze, pode acarretar o comprometimento do projeto, causando impacto no custo e prazo de desenvolvimento. No entanto, existem diversas técnicas que são responsáveis em se obter requisitos de maneira mais adequada, as quais iremos abordar neste trabalho.
-
+>Quando ocorre uma má comunicação entre as partes nessa fase, pode acarretar o comprometimento do projeto, causando impacto no custo e prazo de desenvolvimento. No entanto, existem diversas técnicas que são responsáveis em se obter requisitos de maneira mais adequada.
 >O processo de engenharia de requisitos é composto de quatro atividades:  
 
 -  Estudo de viabilidade 
@@ -166,7 +165,7 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 >(vou por uma imagem aqui depois)
 
  **Estudo de viabilidade**  
->A atividade de estudo de viabilidade é o marco inicial para o desenvolvimento do software. É durante essa fase que ocorre uma primeira comunicação entre o cliente e o analista da equipe de desenvolvimento. De acordo com o livro Sommerville , os resultados dessa atividade definem se o sistema a ser construído contribui ou não para a organização.  
+>A atividade de estudo de viabilidade é o marco inicial para o desenvolvimento do software. É durante essa fase que ocorre uma primeira comunicação entre o cliente e o analista da equipe de desenvolvimento. Os resultados dessa atividade definem se o sistema a ser construído contribui ou não para a organização.  
 
 >Durante essa fase, o analista, juntamente com o cliente,  identificam qual o tamanho e a funcionalidade do sistema, realizam um estudo de viabilidade, por fim obtendo um documento denominado de escopo do projeto. 
 
@@ -195,7 +194,7 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 >E depois de identificadas todas as informações, é criado o escopo do projeto, que deve ser revisado por todos os participantes. Esse documento deve conter uma recomendação se o sistema deve ou não prosseguir para seu desenvolvimento. Caso ele contribua para os objetivos da organização, é iniciada a fase de levantamento e análise de requisitos, a qual é descrita a seguir. 
 
 **Levantamento e análise de requisitos** 
->Essa atividade realiza o levantamento das necessidades do usuário, isto é, os requisitos do sistema. Segundo Sommerville (2007, p. 98), ela visa priorizar e resolver conflitos entre requisitos, pois quando vários usuários participam desse processo, é inevitável que ocorra contradição entre requisitos levantados de usuários distintos. A imagem abaixo exemplifica um modelo comum utilizado nessa fase. 
+>Essa atividade realiza o levantamento das necessidades do usuário, isto é, os requisitos do sistema. Ela visa priorizar e resolver conflitos entre requisitos, pois quando vários usuários participam desse processo, é inevitável que ocorra contradição entre requisitos levantados de usuários distintos. A imagem abaixo exemplifica um modelo comum utilizado nessa fase. 
 
 >Durante essa atividade, o analista inicia uma comunicação com o usuário utilizando técnicas para que possa obter o conhecimento das necessidades do usuário. Com as respostas obtidas, é possível identificar quais serviços o sistema deve oferecer, quais as suas restrições, o que é esperado pelo usuário e demais informações, tal como a possibilidade de integração com outros sistemas. 
 
