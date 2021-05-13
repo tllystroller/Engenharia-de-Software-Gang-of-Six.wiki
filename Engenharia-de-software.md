@@ -19,7 +19,7 @@ dessas restrições.<br/>
 técnicos do desenvolvimento de software. Ela também inclui atividades como gerenciamento de projeto de
 software e desenvolvimento de ferramentas, métodos e teorias para apoiar a produção de software.<br/>
 > <h5> Engenharia de software é importante por dois motivos:<h5/>
->1. Cada vez mais, indivíduos e sociedades dependem dos sistemas de software avançados.Temos de ser capazes
+>1. Cada vez mais, indivíduos e sociedades dependem dos sistemas de software avançados. Temos de ser capazes
 >de produzir sistemas confiáveis econômico e rapidamente.<br>
 ><br>2.Geralmente é mais barato, a longo prazo, usar métodos e técnicas da engenharia de software para sistemas
 >de software, em vez de simplesmente escrever os programas como se fossem algum projeto pessoal. Para a
@@ -76,7 +76,7 @@ componentes em um sistema já existente em vez de desenvolver um sistema a parti
 
  * Modelo em Cascata
 >O primeiro modelo do processo de desenvolvimento de software a ser publicado foi derivado de processos mais gerais da 
-engenharia de sistemas (ROYCE, 1970). Por causa do encadeamento entre uma fase e outra,esse modelo é conhecido como ‘modelo em cascata’, ou ciclo de vida de software.
+engenharia de sistemas (ROYCE, 1970). Por causa do encadeamento entre uma fase e outra, esse modelo é conhecido como ‘modelo em cascata’, ou ciclo de vida de software.
 >O modelo em cascata é um exemplo de um processo dirigido a planos — em princípio, você deve planejar e
 programar todas as atividades do processo antes de começar a trabalhar nelas.
 Os principais estágios do modelo em cascata refletem diretamente as atividades fundamentais do desenvolvimento:<br/>
