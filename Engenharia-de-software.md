@@ -148,4 +148,3 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 
 ### **Requisitos de Software e Engenharia de Requisitos**
 
-Text here
