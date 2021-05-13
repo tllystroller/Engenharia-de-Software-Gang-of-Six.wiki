@@ -201,3 +201,14 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 >Pressman (2006, p. 120) também sugere uma padronização na criação dos documentos de requisitos, para estabelecer uma consistência na especificação a ser criada, no entanto tal padronização é mais indicada para projetos de escala maior, já que em projetos de pequena e média escala pode ser necessária uma flexibilização.
 
 >A especificação é o documento de trabalho que servirá com referência para as demais atividades atividades da engenharia de software. O documento contém informações sobre o que o sistema deve fazer, quais as necessidades reais e quais restrições existem para que o software seja desenvolvido.
+
+**Validação dos requisitos**
+> A validação dos requisitos tem como objetivo garantir que a necessidade do usuário esteja descrita corretamente na documentação de requisitos, a validação é extremamente importante, pois o custo de correção de erros nessa fase é muito inferior aos custos nas fases a frente, como implementação ou testes. Isso acontece porque se encontrados defeitos nas fases posteriores, os requisitos devem ser levantados novamente e, posteriormente, implementados e testados.
+
+> Sommerville (2007, p. 106) propões algumas técnicas para a validação de requisitos, como por exemplo a revisão de requisitos e a prototipação.
+
+> A revisão de requisitos pode ser formal ou informal. A formal é um processo no qual o analista detecta e apresenta para o cliente os possíveis problemas encontrados, como inconsistências, omissões e contradições, logo após as dúvidas levantadas são discutidas entre o cliente e a equipe que desenvolve, tendo como objetivo encontrar uma solução adequada. A informal é basicamente um debate entre cliente e analista, onde muitos problemas podem ser identificados sem que haja a necessidade de uma revisão formal.
+
+> Na prototipação os requisitos são levantados e apresentados em telas para o cliente, tornando fácil a compreensão do sistema a ser desenvolvido, a prototipação é utilizada pois muitas vezes é difícil para o usuário entender as funcionalidades do sistema apenas pela documentação escrita.
+
+> Após a validação dos requisitos, é criado o documento de requisitos, o qual contém todas as informações necessárias para o desenvolvimento do sistema.
