@@ -23,3 +23,5 @@
 > <h5> Manutenção:<h5/>
 > Finalmente a última etapa. Como já deu pra perceber que possui uma ordem, ela se inicia logo após a implementação e não terá fim, pois enquanto o sistema existir, ela estará presente.<br/>
 >É de extrema importância ter um documento que explique e regulamente o que é, e como deve ser feita a manutenção, ditando os cuidados dos clientes, usuários e até mesmo desenvolvedores devem ter. E por fim definir os custos, que serão feitos em todos esses requisitos.<br/>
+
+Aluno: [Yago Alves](https://github.com/Yago-Captain)
