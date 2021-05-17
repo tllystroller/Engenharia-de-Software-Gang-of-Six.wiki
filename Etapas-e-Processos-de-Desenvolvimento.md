@@ -7,7 +7,7 @@
 
 ### **Etapas e Processos de Desenvolvimento**
 
->Digamos que para o desenvolvimento de softwares, existe alguns processos que ocorre em algumas etapas, como análise ou projetos, codificação, testes, implantação, treinamento e manutenção. Mas claro que pode sofrer variação, vai depender do caso, porem de maneira geral o processo de desenvolvimento estará relacionadas as etapas logo abaixo.<br/>
+>Digamos que para o desenvolvimento de softwares, existe alguns processos que ocorre em algumas etapas, como análise ou projetos, codificação, testes, implantação, treinamento e manutenção. Mas claro que pode sofrer variação (todo processo de desenvolvimento de software deve ser modelado conforme a necessidade de cada projeto), vai depender do caso, porem de maneira geral o processo de desenvolvimento estará relacionadas as etapas logo abaixo.<br/>
 > <h5> Projeto ou Análise:<h5/>
 >O projeto é a parte central do sistema, basicamente é onde que será definido o que, como, quando e porque será feito algo. Além disso, também são realizados diversos tipos de análises, prototipação, desenhos de cenários, diagramas e outras representações para tentar aproximar ao máximo a expectativa e o resultado final do sistema.<br/>
 >Diversas metodologias ou paradigmas de projeto podem ser usados, sendo que atualmente, é bem possível que o paradigma mais adequado seja a Análise Orientada a Objeto.<br/>
@@ -29,4 +29,7 @@
 > Finalmente a última etapa. Como já deu pra perceber que possui uma ordem, ela se inicia logo após a implementação e não terá fim, pois enquanto o sistema existir, ela estará presente.<br/>
 >É de extrema importância ter um documento que explique e regulamente o que é, e como deve ser feita a manutenção, ditando os cuidados dos clientes, usuários e até mesmo desenvolvedores devem ter. E por fim definir os custos, que serão feitos em todos esses requisitos.<br/>
 
+Fontes:*Engenharia de software por Chico Alff* <br/>
+*Engenharia Software Sommerville 9ª edição* <br/>
 Aluno: [Yago Alves](https://github.com/Yago-Captain)😎
+***
