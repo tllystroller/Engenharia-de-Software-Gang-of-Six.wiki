@@ -14,6 +14,8 @@
 
 <div/>
 
+*Infográfico: Engenharia de software em 5 etapas* <br/>
+
 > <h5> Projeto ou Análise:<h5/>
 >O projeto é a parte central do sistema, basicamente é onde que será definido o que, como, quando e porque será feito algo. Além disso, também são realizados diversos tipos de análises, prototipação, desenhos de cenários, diagramas e outras representações para tentar aproximar ao máximo a expectativa e o resultado final do sistema.<br/>
 >Diversas metodologias ou paradigmas de projeto podem ser usados, sendo que atualmente, é bem possível que o paradigma mais adequado seja a Análise Orientada a Objeto.<br/>
