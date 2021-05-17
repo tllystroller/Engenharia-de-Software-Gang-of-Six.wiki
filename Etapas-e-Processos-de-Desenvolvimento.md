@@ -7,6 +7,13 @@
 ### **Etapas e Processos de Desenvolvimento**
 
 >Digamos que para o desenvolvimento de softwares, existe alguns processos que ocorre em algumas etapas, como análise ou projetos, codificação, testes, implantação, treinamento e manutenção. Mas claro que pode sofrer variação (todo processo de desenvolvimento de software deve ser modelado conforme a necessidade de cada projeto), vai depender do caso, porem de maneira geral o processo de desenvolvimento estará relacionadas as etapas logo abaixo.<br/>
+
+<div aling"center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem%20git02.1.png)
+
+<div/>
+
 > <h5> Projeto ou Análise:<h5/>
 >O projeto é a parte central do sistema, basicamente é onde que será definido o que, como, quando e porque será feito algo. Além disso, também são realizados diversos tipos de análises, prototipação, desenhos de cenários, diagramas e outras representações para tentar aproximar ao máximo a expectativa e o resultado final do sistema.<br/>
 >Diversas metodologias ou paradigmas de projeto podem ser usados, sendo que atualmente, é bem possível que o paradigma mais adequado seja a Análise Orientada a Objeto.<br/>
