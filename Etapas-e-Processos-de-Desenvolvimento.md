@@ -3,7 +3,6 @@
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem%20git01.1.jpg)
 
 <div/>
-# Etapas e Processos de Desenvolvimento
 
 ### **Etapas e Processos de Desenvolvimento**
 
