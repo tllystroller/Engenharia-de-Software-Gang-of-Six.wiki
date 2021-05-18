@@ -47,9 +47,10 @@
 </div>
 <div align="center">
 Modelo de desenvolvimento: Cascata<br/>
-</div>
+</div><br/>
 
->Como vimos anteriormente durante todo a ordem organizacional desse tema em questão, todas as atividades do projeto foram executadas em série, ou seja, cada etapa só inicia quando se conclui a anterior. Esse dentre todos os modelos, além de ser o mais conhecido, ele acaba sendo o mais simples/intuitivo.<br/>
+>Como vimos anteriormente durante todo a ordem organizacional desse tema em questão, todas as atividades do projeto foram executadas em série, ou seja, cada etapa só inicia quando se conclui a anterior. Esse dentre os modelos, além de ser o mais conhecido, ele acaba sendo o mais simples/intuitivo.
+>E finalmente para concluir, fique com esse aviso: **Atenção!** cada empresa pode definir o seu processo de desenvolvimento de software. Então, este modelo (Cascata) pode sofrer variações, porem ainda será chamado de cascata (Modelo Queda d'Água), pois como ja foi dito, sua principal caracteristica é a execução sequencial das atividades.<br/>
 
 
 Fontes:*Engenharia de software por Chico Alff* <br/>
