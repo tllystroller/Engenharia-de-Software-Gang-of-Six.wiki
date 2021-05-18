@@ -1,4 +1,4 @@
-**BEM-VINDO AO WIKI!**📘📖
+**BEM-VINDO AO WIKI**!!📘📖
 >As páginas a seguir tem como objetivo ajudar a sua fome por conhecimento, ao mesmo tempo em que conhecem um pouco mais sobre o nosso projeto.<br/>
 >As informações contidas nessas páginas foram feito por um grupo, reunindo informações dos mais diversos meios até chegar nesse resultado, espero que gostem.<br/>
 
