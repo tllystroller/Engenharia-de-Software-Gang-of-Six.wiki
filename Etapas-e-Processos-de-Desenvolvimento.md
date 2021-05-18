@@ -21,6 +21,7 @@
 >Diversas metodologias ou paradigmas de projeto podem ser usados, sendo que atualmente, é bem possível que o paradigma mais adequado seja a Análise Orientada a Objeto.<br/>
 > <h5> Codificação:<h5/>
 >É uma atividade subordinada no projeto. Ela pode ser vista como o próprio desenvolvimento dito. Pois são escritas varias linhas de código que fazem a ligação direta do sistema com o BD (banco de dados) e outros dispositivos, que por fim geram os resultados que foi anteriormente especificado no projeto.<br/>
+>Um dos princípios universais pra essa etapa, é de que um código deve ser entendível e alterável por qualquer outro desenvolvedor, onde esse deva possuir as mesmas competências  técnicas independentemente do tempo transcorrido após a implementação.<br/>
 > <h5> Testes:<h5/>
 >Essa etapa é de muita importância, pois é nela que vamos descobrir se existe falhas através desses testes realizados, para garantir que o sistema esteja se comportando dentro das bases definidas no projeto.<br/>
 >Mas não se engane, esses testes não pode ser feita de qualquer maneira ou por qualquer um. Tem que estabelecer o melhor procedimentos para testes, que por fim irá gerar um possível bom resultado. Dentre esses procedimentos temos:<br/>
@@ -36,6 +37,17 @@
 > <h5> Manutenção:<h5/>
 > Finalmente a última etapa. Como já deu pra perceber que possui uma ordem, ela se inicia logo após a implementação e não terá fim, pois enquanto o sistema existir, ela estará presente.<br/>
 >É de extrema importância ter um documento que explique e regulamente o que é, e como deve ser feita a manutenção, ditando os cuidados dos clientes, usuários e até mesmo desenvolvedores devem ter. E por fim definir os custos, que serão feitos em todos esses requisitos.<br/>
+
+* Assunto extra!
+>Esse modelo que usei para descrever sobre o desenvolvimento de software, se encaixa perfeitamente no modelo queda d'água, mais conhecido como Cascata ou wartefall.<br/>
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem%20git03.png)<br/>
+
+</div>
+
+                                                         *Modelo de desenvolvimento Cascata(waterfall)* <br/>
+
 
 Fontes:*Engenharia de software por Chico Alff* <br/>
 *Engenharia Software Sommerville 9ª edição* <br/>
