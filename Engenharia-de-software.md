@@ -2,6 +2,10 @@
 >As páginas a seguir tem como objetivo ajudar a sua fome por conhecimento, ao mesmo tempo em que conhecem um pouco mais sobre o nosso projeto.<br/>
 >As informações contidas nessas páginas foram feito por um grupo, reunindo informações dos mais diversos meios até chegar nesse resultado, espero que gostem.<br/>
 
+**Vamos conversar**
+>Sem enrolar muito vamos direto ao ponto.<br/>
+> Por meio das opções abaixo, caso você se interesse por um assunto em especifico, pode escolher sem perder muito tempo procurando algo, porem caso seja alguém que tem uma ambição um pouco mais aprofundada, a construção desse projeto lhe favorecerá muito bem. Onde toda a equipe procurou a melhor forma organizacional para o seu aprendizado. Boa leitura! E lembre-se: "O verdadeiro sábio não é aquele que acha que sabe, mas aquele que busca"(Frase de Hermann Hesse e adaptada por nós 👨‍🦳).<br/>
+
 **SUMÁRIO**🔎
 
 [1. O que é Engenharia de Software?](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/O-que-%C3%A9-Engenharia-de-Software%3F)<br/>
