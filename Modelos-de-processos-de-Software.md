@@ -82,4 +82,4 @@ Do ponto de vista do gerenciamento, a abordagem incremental tem dois problemas:
 </div>
 
 Fonte:*Engenharia Software Sommerville 9ª edição* <br/>
-Aluno: [Adriano machado](https://github.com/Adriano888)
+Aluno: [Adriano Machado](https://github.com/Adriano888)
