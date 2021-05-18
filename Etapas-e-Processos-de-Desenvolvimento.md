@@ -45,8 +45,11 @@
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem%20git03.png)<br/>
 
 </div>
+<div align="center">
+Modelo de desenvolvimento: Cascata<br/>
+</div>
 
-                                                         *Modelo de desenvolvimento Cascata(waterfall)* <br/>
+>Como vimos anteriormente durante todo a ordem organizacional desse tema em questão, todas as atividades do projeto foram executadas em série, ou seja, cada etapa só inicia quando se conclui a anterior. Esse dentre todos os modelos, além de ser o mais conhecido, ele acaba sendo o mais simples/intuitivo.<br/>
 
 
 Fontes:*Engenharia de software por Chico Alff* <br/>
