@@ -41,4 +41,4 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 >Devemos lembrar que após o primeiro release do software, a manutenção será a etapa que mais durará, e enquanto o software estiver sendo útil nas atividades dos usuários, a manutenção estará presente.
 
 *Fonte: SOMMERVILLE, I. Engenharia de software. São Paulo: Pearson, 2011.*<br/>
-Aluno: [Adriano Machado](https://github.com/Adriano888) / [Yago](https://github/Yago-Capitain)
+Aluno: [Adriano Machado](https://github.com/Adriano888) / [Yago Alves](https://github/Yago-Capitain)
