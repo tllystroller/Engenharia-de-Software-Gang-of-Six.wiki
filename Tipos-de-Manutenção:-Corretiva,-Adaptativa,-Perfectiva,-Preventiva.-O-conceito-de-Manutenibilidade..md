@@ -1,4 +1,4 @@
->**A manutenção de software** é o processo geral de mudança em um sistema depois que ele é liberado para uso.
+>**A manutenção de software**  é o processo geral de mudança em um sistema depois que ele é liberado para uso.
 >O termo geralmente se aplica ao software customizado em que grupos de desenvolvimento separados estão envolvidos antes e depois da liberação. As alterações feitas no software podem ser simples mudanças para correção de erros de codificação, até mudanças mais extensas para correção de erros de projeto, ou melhorias significativas para corrigir erros de especificação ou acomodar novos requisitos. As mudanças são implementadas por meio da
 modificação de componentes do sistema existente e, quando necessário, por meio da adição de novos componentes.
 >Neste material estudaremos sobre os tipos de manutenção que um software pode ter.
