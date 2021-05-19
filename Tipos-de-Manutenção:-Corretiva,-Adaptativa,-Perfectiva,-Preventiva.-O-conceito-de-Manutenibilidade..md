@@ -9,7 +9,7 @@ Organizar, planejar e se preparar para a etapa da manutenção de software é um
 
 </div>
 <div align="center">
-_Imagem extraída do conteúdo interativo no SIA_<br/>
+**Imagem extraída do conteúdo interativo no SIA**<br/>
 </div><br/>
 
 >Segundo Sommerville (2011), a manutenção de software é o processo geral de mudança em um sistema depois que ele é liberado para uso. De acordo com o autor, existem três tipos de manutenção de software:<br/>
@@ -26,11 +26,11 @@ defeitos.
 >Na prática, costuma-se dar nomes diferentes às manutenções, por exemplo: manutenção corretiva. Esse termo é universalmente usado para se referir à correção de defeitos no software. Existe também o termo “manutenção adaptativa”, usado para referir-se à adaptação ao novo ambiente ou aos novos requisitos. Além disso, existe a “manutenção perfectiva”, que significa aperfeiçoar o sistema por meio de implementações de novos requisitos. A “manutenção perfectiva” também pode ser chamada de “manutenção de funcionalidade de sistema”, usada para melhorar sua estrutura e seu desempenho.
 <div align="center">
 
-![imagem]()
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem_manut.2.png)
 
 </div>
 <div align="center">
-_Distribuição de esforços de manutenção_<br/>
+**Distribuição de esforços de manutenção**<br/>
 </div><br/>
 
 >As empresas precisam ter a preocupação de que suas soluções de software sejam desenvolvidas de forma que possam evoluir para atender às necessidades dos
