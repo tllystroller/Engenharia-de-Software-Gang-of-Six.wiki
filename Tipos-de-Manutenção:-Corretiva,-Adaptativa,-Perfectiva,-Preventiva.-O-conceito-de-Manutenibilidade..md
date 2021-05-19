@@ -8,7 +8,6 @@ Organizar, planejar e se preparar para a etapa da manutenção de software é um
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem_manut.1.png)<br/>
 
 </div>
-
 <div align="center">
 *Imagem extraída do conteúdo interativo no SIA*<br/>
 
