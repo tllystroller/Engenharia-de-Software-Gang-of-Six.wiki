@@ -12,4 +12,4 @@
 [2. Etapas e Processos de Desenvolvimento.](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Etapas-e-Processos-de-Desenvolvimento)<br/>
 [3. Modelos de processos de Software.](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Modelos-de-processos-de-Software)<br/>
 [4. Requisitos de Software e Engenharia de Requisitos.](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Requisitos-de-Software-e-Engenharia-de-Requisitos.)<br/>
-[5. Tipos de Manutenção: Corretiva, Adaptativa, Perfectiva, Preventiva. O conceito de Manutenibilidade.](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Tipos-de-Manuten%C3%A7%C3%A3o%3A-Corretiva%2C-Adaptativa%2C-Perfectiva%2C-Preventiva.-O-conceito-de-Manutenibilidade./_edit)
+[5. Tipos de Manutenção: Corretiva, Adaptativa, Perfectiva, Preventiva. O conceito de Manutenibilidade.](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Tipos-de-Manuten%C3%A7%C3%A3o:-Corretiva,-Adaptativa,-Perfectiva,-Preventiva.-O-conceito-de-Manutenibilidade.)
