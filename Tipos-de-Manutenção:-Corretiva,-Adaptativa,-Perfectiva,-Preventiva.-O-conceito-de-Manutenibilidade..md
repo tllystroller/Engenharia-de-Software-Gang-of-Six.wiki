@@ -3,8 +3,11 @@
 modificação de componentes do sistema existente e, quando necessário, por meio da adição de novos componentes.
 >Neste material estudaremos sobre os tipos de manutenção que um software pode ter.
 Organizar, planejar e se preparar para a etapa da manutenção de software é uma boa iniciativa que as empresas podem adotar para que essa fase seja conduzida de forma mais otimizada e benéfica para os usuários da solução.
+<div align="center">
 
-(imagem)
+![imagem]()<br/>
+
+</div>
 
 >Segundo Sommerville (2011), a manutenção de software é o processo geral de
 mudança em um sistema depois que ele é liberado para uso. De acordo com o autor,
