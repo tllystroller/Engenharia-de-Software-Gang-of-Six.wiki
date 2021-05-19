@@ -10,9 +10,10 @@ Organizar, planejar e se preparar para a etapa da manutenção de software é um
 </div>
 
 <div align="center">
-*Texto*<br/>
+*Imagem extraída do conteúdo interativo no SIA*<br/>
 
 </div>
+
 >Segundo Sommerville (2011), a manutenção de software é o processo geral de
 mudança em um sistema depois que ele é liberado para uso. De acordo com o autor,
 existem três tipos de manutenção de software:<br/>
