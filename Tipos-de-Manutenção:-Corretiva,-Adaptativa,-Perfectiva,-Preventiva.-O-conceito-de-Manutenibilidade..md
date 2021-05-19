@@ -40,4 +40,4 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 >À medida que as soluções de software vão sendo usadas, mudanças vão surgindo, e acredite: elas são necessárias para manter a utilidade do sistema.
 >Devemos lembrar que após o primeiro release do software, a manutenção será a etapa que mais durará, e enquanto o software estiver sendo útil nas atividades dos usuários, a manutenção estará presente.
 
-**Fonte: SOMMERVILLE, I. Engenharia de software. São Paulo: Pearson, 2011.**
+*Fonte: SOMMERVILLE, I. Engenharia de software. São Paulo: Pearson, 2011.*
