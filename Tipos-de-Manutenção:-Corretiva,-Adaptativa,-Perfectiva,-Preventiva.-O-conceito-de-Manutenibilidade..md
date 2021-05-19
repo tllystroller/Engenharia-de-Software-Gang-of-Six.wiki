@@ -5,7 +5,7 @@ modificação de componentes do sistema existente e, quando necessário, por mei
 Organizar, planejar e se preparar para a etapa da manutenção de software é uma boa iniciativa que as empresas podem adotar para que essa fase seja conduzida de forma mais otimizada e benéfica para os usuários da solução.
 <div align="center">
 
-![imagem]()<br/>
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem_manut.1.png)<br/>
 
 </div>
 
