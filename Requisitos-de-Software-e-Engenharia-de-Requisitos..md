@@ -70,4 +70,4 @@
 
 Fonte:*Engenharia Software Sommerville 9ª edição*
 ***
-Alunos: Guilherme Marinho e Samuel Moreira
+Alunos:[Guilherme Marinho](https://github.com/GuilherAndrad) e [Samuel Moreira]() 
