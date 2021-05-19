@@ -39,3 +39,5 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 >A manutenibilidade é um atributo crítico, porque as solicitações de mudanças na solução de software vão acontecer. Projetar um software para que possa absorver mudanças com mais facilidade e menos impacto é uma característica necessária para um ambiente de negócio caracterizado por mudanças constantes.
 >À medida que as soluções de software vão sendo usadas, mudanças vão surgindo, e acredite: elas são necessárias para manter a utilidade do sistema.
 >Devemos lembrar que após o primeiro release do software, a manutenção será a etapa que mais durará, e enquanto o software estiver sendo útil nas atividades dos usuários, a manutenção estará presente.
+
+**Fonte: SOMMERVILLE, I. Engenharia de software. São Paulo: Pearson, 2011.**
