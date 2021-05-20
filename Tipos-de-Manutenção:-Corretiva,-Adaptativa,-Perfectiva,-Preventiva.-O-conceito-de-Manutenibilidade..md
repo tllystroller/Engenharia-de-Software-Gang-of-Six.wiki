@@ -53,6 +53,7 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 
 >Vamos falar brevemente sobre cada uma, referentes a visão de Pressman.<br/>
 * Manutenção Corretiva;
+>Nome bastante sugestivo, não é mesmo? Enfim, basicamente é a correção de erros que não foram identificados em sua fase de testes(se o projeto tiver uma fase de teste),em suma esses erros não atrapalham e nem se agravam seriamente, já que normalmente são solucionados de maneira simples, através de alguns reparos, porem nem tudo pode acontecer como previsto, ainda mais quando se trata de softwares, pode haver casos mais complicados, onde são feitos reparos temporarios, apenas para ganhar tempo, para que o software volte a executar pelo menos suas funções básicas, até o verdadeiro problema ser totalmente resolvido, disponibilizando uma nova versão.
 * Manutenção Adaptativa;
 * Manutenção Perfectiva;
 * Manutenção Preventiva;
