@@ -1,12 +1,13 @@
-(parte do samu)
+### Métricas de processo
 
+> Métricas do processo são medidas quantitativas que permitem ao pessoal de software ter ideia da eficácia do processo de software. Permitem, também, à organização de engenharia de software ter idéia da eficácia de um determinado processo.
 
+>* **Indicadores de processo** permitem à organização de engenharia de software ter ideia da eficácia de um processo existente.
+>* Elas permitem aos gerentes e profissionais avaliarem o que funciona e o que não funciona.
+>* Métricas de processo são coletadas ao longo de todos os projetos e durante  longos períodos.
+>* Seu objetivo é fornecer indicadores que levem ao aperfeiçoamento do processo de software a longo prazo.
 
-
-
-
-
-
+> Os indicadores citados acima são basicamente uma métrica, ou um conjunto de métricas, que fornece compreensão de um processo de software ou do produto propriamente dito. Ex. comparando duas métricas, chega-se a uma conclusão que permite embasar uma tomada de decisão.
 
 ### Métricas de Produto
 
