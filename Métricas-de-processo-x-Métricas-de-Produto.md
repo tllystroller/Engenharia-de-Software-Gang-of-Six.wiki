@@ -20,5 +20,5 @@
 >
 >Um dos maiores problemas que ocorrem com a coleta de dados em software e projetos de software é que os dados podem ser “mal interpretados” e levar a resultados imprecisos ou incorretos. A interpretação dos dados do produto ou processo é um método incerto, e os itens de medição não são isolados de seu ambiente e as mudanças nesse ambiente podem invalidar as comparações de dados. Além disso, as métricas variam de acordo com o projeto, com os objetivos da equipe de gerenciamento da qualidade e com o tipo de software que está sendo desenvolvido.<br/>
 
-Fonte:*Engenharia Software Sommerville 9ª edição*<br/>
-Alunos: [Guilherme Marinho](https://github.com/GuilherAndrad) e [Samuel Moreira](https://github.com/Smk3Br) 
+Fonte: *Engenharia Software Sommerville 9ª edição*<br/>
+Alunos: [Guilherme Marinho](https://github.com/GuilherAndrad)/[Samuel Moreira](https://github.com/Smk3Br) 
