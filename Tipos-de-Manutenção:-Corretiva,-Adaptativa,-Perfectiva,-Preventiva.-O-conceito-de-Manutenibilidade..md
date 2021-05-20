@@ -51,6 +51,12 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 
 </div>
 
+>Vamos falar brevemente sobre cada uma, referentes a visão de Pressman.<br/>
+* Manutenção Corretiva;
+* Manutenção Adaptativa;
+* Manutenção Perfectiva;
+* Manutenção Preventiva;
+
 
 *Fonte: SOMMERVILLE, I. Engenharia de software. São Paulo: Pearson, 2011.*<br/>
 Alunos: [Adriano Machado](https://github.com/Adriano888) / [Yago Alves](https://github.com/Yago-Captain)😎
