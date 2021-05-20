@@ -50,6 +50,9 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem%20git%2004.png)
 
 </div>
+<div align="center">
+Visão Pressman tipos de manutenção<br/>
+</div><br/>
 
 >Vamos falar brevemente sobre cada uma, referentes a visão de Pressman.<br/>
 * Manutenção Corretiva;
@@ -67,4 +70,5 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 
 
 *Fonte: SOMMERVILLE, I. Engenharia de software. São Paulo: Pearson, 2011.*<br/>
+*Fonte: Engenharia de Software. Roger Pressman*<br/>
 Alunos: [Adriano Machado](https://github.com/Adriano888) / [Yago Alves](https://github.com/Yago-Captain)😎
