@@ -69,4 +69,4 @@
 > Após a validação dos requisitos, é criado o documento de requisitos, o qual contém todas as informações necessárias para o desenvolvimento do sistema.<br/>
 
 Fonte:*Engenharia Software Sommerville 9ª edição*<br/>
-Alunos: [Guilherme Marinho](https://github.com/GuilherAndrad) e [Samuel Moreira](https://github.com/Smk3Br) 
+Alunos: [Guilherme Marinho](https://github.com/GuilherAndrad)/[Samuel Moreira](https://github.com/Smk3Br) 
