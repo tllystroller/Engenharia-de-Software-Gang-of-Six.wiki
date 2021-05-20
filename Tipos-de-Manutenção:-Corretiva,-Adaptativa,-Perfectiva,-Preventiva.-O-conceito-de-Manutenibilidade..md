@@ -38,7 +38,19 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 >A manutenibilidade, de acordo com Pressman (2016), é a facilidade com a qual um programa pode ser corrigido se for encontrado um erro, adaptado se o ambiente mudar ou melhorado se o cliente desejar uma alteração nos requisitos.
 >A manutenibilidade é um atributo crítico, porque as solicitações de mudanças na solução de software vão acontecer. Projetar um software para que possa absorver mudanças com mais facilidade e menos impacto é uma característica necessária para um ambiente de negócio caracterizado por mudanças constantes.
 >À medida que as soluções de software vão sendo usadas, mudanças vão surgindo, e acredite: elas são necessárias para manter a utilidade do sistema.
->Devemos lembrar que após o primeiro release do software, a manutenção será a etapa que mais durará, e enquanto o software estiver sendo útil nas atividades dos usuários, a manutenção estará presente.
+>Devemos lembrar que após o primeiro release do software, a manutenção será a etapa que mais durará, e enquanto o software estiver sendo útil nas atividades dos usuários, a manutenção estará presente.<br/>
+
+>**Pressman e seu quarto tipo de manutenção.**<br/>
+
+>Como vimos logo acima, foi apresentado o ponto de vista segundo Sommerville, onde a manutenção de Software engloba três atividades: manutenção corretiva (reparo de defeitos no software), manutenção adaptativa (adaptação do software a um ambiente operacional diferente), manutenção evolutiva (manutenção para adicionar funcionalidades ao software ou modificá-la).<br/>
+>Porem, para mostrar diferentes pontos, vamos falar um pouco sobre o Pressman e sua classificação, que acrescenta um quarto tipo de manutenção preventiva ou reengenharia.
+
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem%20git%2004.png)
+
+</div>
+
 
 *Fonte: SOMMERVILLE, I. Engenharia de software. São Paulo: Pearson, 2011.*<br/>
 Alunos: [Adriano Machado](https://github.com/Adriano888) / [Yago Alves](https://github.com/Yago-Captain)😎
