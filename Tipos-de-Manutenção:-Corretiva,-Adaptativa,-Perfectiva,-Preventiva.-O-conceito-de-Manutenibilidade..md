@@ -43,7 +43,7 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 >**Pressman e seu quarto tipo de manutenção.**<br/>
 
 >Como vimos logo acima, foi apresentado o ponto de vista segundo Sommerville, onde a manutenção de Software engloba três atividades: manutenção corretiva (reparo de defeitos no software), manutenção adaptativa (adaptação do software a um ambiente operacional diferente), manutenção evolutiva (manutenção para adicionar funcionalidades ao software ou modificá-la).<br/>
->Porem, para mostrar diferentes pontos, vamos falar um pouco sobre o Pressman e sua classificação, que acrescenta um quarto tipo de manutenção preventiva ou reengenharia.
+>Porem, para mostrar diferentes pontos, vamos falar um pouco sobre o Pressman e sua classificação, que acrescenta um quarto tipo de manutenção preventiva ou reengenharia. Como mostra na imagem abaixo, são apresentados esses quatro tipos de manutenção, onde estão estruturados, e sua estrutura é exemplificada a partir de uma requisição de modificação, adjunto de uma avaliação genérica dos tipos de manutenção que eram pra ser os processos de correção.
 
 <div align="center">
 
