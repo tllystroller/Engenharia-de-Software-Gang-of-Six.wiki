@@ -59,7 +59,11 @@ usuários de suas soluções. Essa facilidade de evolução é chamada de manute
 * Manutenção Perfectiva;
 >Esse por sua vez tem uma finalidade básica e objetiva, através de modificações não previstas no documento de requisitos original do software. Melhorando a qualidade e adicionando novas funções, além de melhorar seu desempenho. As vezes mudando seu código-fonte se necessário, para obter uma melhor adequação, ou ter uma melhor legibilidade.<br/>
 * Manutenção Preventiva;
->E por fim, a preventiva, que através de alterações, busca melhorar a confiabilidade ou oferecer uma melhor estrutura para futuras manutenções. Seu objetivo é tratar um possível futuro erro antes mesmo dele acontecer, seguindo uma observação conhecida pelos mantenedores, onde pode acontecer algum tipo de erro no software. 
+>E por fim, a preventiva, que através de alterações, busca melhorar a confiabilidade ou oferecer uma melhor estrutura para futuras manutenções. Seu objetivo é tratar um possível futuro erro antes mesmo dele acontecer, seguindo uma observação conhecida pelos mantenedores, onde pode acontecer algum tipo de erro no software.<br/>
+
+*EXTRA*
+>Dentre essas manutenções, a preventiva é a que recebe menos atenção, onde era pra ser o oposto, deveria ter um foco dobrado.<br/>
+>Normalmente isso ocorre, porque a real preocupação não é em prevenir o problemas e sim em corrigi-los caso apareçam ( e pode acreditar, vão aparecer). 
 
 
 *Fonte: SOMMERVILLE, I. Engenharia de software. São Paulo: Pearson, 2011.*<br/>
