@@ -14,3 +14,4 @@
 [4. Requisitos de Software e Engenharia de Requisitos.](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Requisitos-de-Software-e-Engenharia-de-Requisitos.)<br/>
 [5. Tipos de Manutenção: Corretiva, Adaptativa, Perfectiva, Preventiva. O conceito de Manutenibilidade.](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Tipos-de-Manuten%C3%A7%C3%A3o:-Corretiva,-Adaptativa,-Perfectiva,-Preventiva.-O-conceito-de-Manutenibilidade.)<br/>
 [6. Métricas de Processo x Métricas de Produto.](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/M%C3%A9tricas-de-processo-x-M%C3%A9tricas-de-Produto)
+[7. Diagramas de UML em Engenharia de Software.]()
