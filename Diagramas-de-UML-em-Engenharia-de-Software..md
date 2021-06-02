@@ -1,9 +1,9 @@
-<h4> O que são? <h4/> tallys
+<h4> O que são? <h4/> tallys -> Responsável
 
 ....
 
 
-<h4> Porque usar? <h4/> tallys
+<h4> Porque usar? <h4/> tallys -> Responsável
 
 ......
 
@@ -13,6 +13,6 @@
 ......
 
  **Diagramas** 
-* Casos de Uso com Exemplos; yago e gui
+* Casos de Uso com Exemplos; <br/> Yago e Guilherme -> Responsáveis
 * Diagrama de Classes com Exemplos;
 * Diagrama de Objetos com Exemplos;
