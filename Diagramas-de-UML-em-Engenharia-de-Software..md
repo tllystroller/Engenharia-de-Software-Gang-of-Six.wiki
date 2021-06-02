@@ -12,7 +12,7 @@
 
 ......
 
-> Diagramas <br/>
+ **Diagramas** 
 * Casos de Uso com Exemplos; yago e gui
 * Diagrama de Classes com Exemplos;
 * Diagrama de Objetos com Exemplos;
