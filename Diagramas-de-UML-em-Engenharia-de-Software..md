@@ -1,5 +1,13 @@
 <h4> O que são? <h4/>
-     UML é uma notação gráfica usada para modelagem de software. A linguagem define um conjunto de diagramas para registrar e auxiliar no projeto de sistemas de software, especialmente sistemas orientados a objetos. A origem da UML pode ser rastreada até a década de 1980, quando o paradigma orientado a objetos amadureceu e estava em seu apogeu. Portanto, várias linguagens orientadas a objetos surgiram, como C ++, e alguns símbolos gráficos para modelagem de software. Vale lembrar que o sistema na década de 1980 foi desenvolvido com base no modelo em cascata, que prescreve uma longa e demorada fase de projeto. A proposta da UML é criar um modelo gráfico neste estágio e, em seguida, passá-lo ao programador para convertê-lo em código-fonte.<br/>
+
+<div aling"center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/logo%20UML.jpg)
+
+<div/>
+<br/>
+
+UML é uma notação gráfica usada para modelagem de software. A linguagem define um conjunto de diagramas para registrar e auxiliar no projeto de sistemas de software, especialmente sistemas orientados a objetos. A origem da UML pode ser rastreada até a década de 1980, quando o paradigma orientado a objetos amadureceu e estava em seu apogeu. Portanto, várias linguagens orientadas a objetos surgiram, como C ++, e alguns símbolos gráficos para modelagem de software. Vale lembrar que o sistema na década de 1980 foi desenvolvido com base no modelo em cascata, que prescreve uma longa e demorada fase de projeto. A proposta da UML é criar um modelo gráfico neste estágio e, em seguida, passá-lo ao programador para convertê-lo em código-fonte.<br/>
 <br>
     Na verdade, a UML é o resultado de esforços para unificar os símbolos gráficos que surgiram no final dos anos 1980 e no início dos anos 1990. Especificamente, a primeira versão da UML foi proposta em 1995 como resultado da unificação dos símbolos desenvolvidos independentemente por três famosos engenheiros de software da época: Grady Booch, Jim Rumbaugh e Ivar Jacobson. Naquela época existia também uma ferramenta para desenho de diagramas UML, chamada CASE tool (Computer-Aided Software Engineering), o nome foi inspirado nas ferramentas CAD (Computer Aided Design), usadas para criar modelos de produtos de engenharia tradicionais, como casas, pontes, carros, aviões, etc. Portanto, é importante ter um padrão UML para que os diagramas criados em uma ferramenta CASE possam ser abertos e editados em outra ferramenta de outra empresa.Na verdade, em 1997, a UML se tornou um padrão gerenciado pela OMG, que é uma organização de padrões fundada pela indústria de software. Desde o início, o desenvolvimento da UML foi liderado por consultores influentes e grandes ferramentas ou empresas de consultoria (como a Rational, que mais tarde foi adquirida pela IBM).
 
