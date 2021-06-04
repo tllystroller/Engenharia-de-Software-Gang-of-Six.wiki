@@ -38,12 +38,20 @@ Ele mostra de extrema importância em casos como:
 * Metas que o sistema ou aplicativo ajuda essas entidades (conhecidas como atores) a atingir;
 * O escopo do sistema;
 
-Este artefato é comumente derivado da especificação de requisitos, que por sua vez não faz parte da UML. Pode ser utilizado também para criar o documento de requisitos.<br/>
-Diagramas de Casos de Uso são compostos basicamente por quatro partes:
+Enfim, como funciona a estrutura  para se criar esse diagrama? São compostos basicamente por quatro partes:
 * Cenário: Sequência de eventos que acontecem quando um usuário interage com o sistema;
 * Ator: Usuário do sistema, ou melhor, um tipo de usuário;
 * Use Case: É uma tarefa ou uma funcionalidade realizada pelo ator (usuário);
 * Comunicação: é o que liga um ator com um caso de uso;
+
+O diagrama de caso de uso é formado por componentes comuns, então vamos descobrir como ele é feito?
+Como foi citado acima, ele possui uma estrutura/proposta bem eficiente, sendo basicamente formado por:<br/>
+**Atores**: os usuários que interagem com o sistema. Ator pode ser uma pessoa, organização ou sistema externo que interage com seu aplicativo ou sistema. Eles devem ser objetos externos que produzam ou consumam dados.<br/>
+
+**Sistema**: uma sequência específica de ações e interações entre os atores e o sistema. O sistema também pode ser chamado de cenário.<br/>
+
+**Metas**: o resultado final da maioria dos casos de uso. Um diagrama criado corretamente deve descrever as atividades e variantes usadas para atingir a meta.<br/>
+
 Vamos criar um cenário de exemplo para vermos a notação de um diagrama de caso de uso:
 
 “A clínica médica Saúde Perfeita precisa de um sistema de agendamento de consultas e exames. Um paciente entra em contato com a clínica para marcar consultas visando realizar um check-up anual com seu médico de preferência. A recepcionista procura data e hora disponível mais próxima na agenda do médico e marca as consultas. Posteriormente o paciente realiza a consulta, e nela o médico pode prescrever medicações e exames, caso necessário”.<br/>
