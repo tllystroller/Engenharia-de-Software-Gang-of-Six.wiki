@@ -52,6 +52,15 @@ Como foi citado acima, ele possui uma estrutura/proposta bem eficiente, sendo ba
 
 **Metas**: o resultado final da maioria dos casos de uso. Um diagrama criado corretamente deve descrever as atividades e variantes usadas para atingir a meta.<br/>
 
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/imagem%20git%20caso%20de%20uso.png)<br/>
+
+<div/>
+<br/>
+
+Ainda não é o fim, mas estamos quase lá! essa é a famosa cereja do bolo. Estamos falando dos símbolos  e notação do diagrama de caso de uso
+
 Vamos criar um cenário de exemplo para vermos a notação de um diagrama de caso de uso:
 
 “A clínica médica Saúde Perfeita precisa de um sistema de agendamento de consultas e exames. Um paciente entra em contato com a clínica para marcar consultas visando realizar um check-up anual com seu médico de preferência. A recepcionista procura data e hora disponível mais próxima na agenda do médico e marca as consultas. Posteriormente o paciente realiza a consulta, e nela o médico pode prescrever medicações e exames, caso necessário”.<br/>
