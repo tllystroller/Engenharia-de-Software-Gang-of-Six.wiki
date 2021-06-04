@@ -108,6 +108,8 @@ Esse diagrama (que encontrei no site da lucid), achei bem interessante, vou colo
 Imagem extraída do lucid e editada por:Yago<br/>
 </div><br/>
 
+Extra: Nesse caso de uso em questão, possui casos de uso fora da caixa, onde são considerados fora do escopo do sistema, que é um belo exemplo da **Caixa de limite do sistema**, que já foi descrito acima, onde basicamente é a caixa que define um escopo do sistema para os casos de uso.<br/>
+
 Fontes:*Devmedia>Engenharia de Software> O que é UML e Diagramas de Caso de Uso*/*Lucidchart> Por que usar um diagrama UML?*<br/>
 Responsáveis: [Yago Alves da Silva](https://github.com/Yago-Captain)😎 e [Guilherme Marinho](https://github.com/GuilherAndrad) <br/>
 * Diagrama de Classes com Exemplos;
