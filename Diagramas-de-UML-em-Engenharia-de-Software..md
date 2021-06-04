@@ -30,6 +30,18 @@ Aluno: [Tallys dos Santos](https://github.com/tllystroller)
 ......
 
  **Diagramas** 
-* Casos de Uso com Exemplos; <br/> Yago e Guilherme -> Responsáveis
+* Casos de Uso com Exemplos;
+
+Esse diagrama documenta o que o sistema faz do ponto de vista do usuário. Em outras palavras, ele descreve as principais funcionalidades do sistema e a interação dessas funcionalidades com os usuários do mesmo sistema. Nesse diagrama não nos aprofundamos em detalhes técnicos que dizem como o sistema faz.
+Este artefato é comumente derivado da especificação de requisitos, que por sua vez não faz parte da UML. Pode ser utilizado também para criar o documento de requisitos.<br/>
+Diagramas de Casos de Uso são compostos basicamente por quatro partes:
+* Cenário: Sequência de eventos que acontecem quando um usuário interage com o sistema;
+* Ator: Usuário do sistema, ou melhor, um tipo de usuário;
+* Use Case: É uma tarefa ou uma funcionalidade realizada pelo ator (usuário);
+* Comunicação: é o que liga um ator com um caso de uso;
+Vamos criar um cenário de exemplo para vermos a notação de um diagrama de caso de uso:
+
+“A clínica médica Saúde Perfeita precisa de um sistema de agendamento de consultas e exames. Um paciente entra em contato com a clínica para marcar consultas visando realizar um check-up anual com seu médico de preferência. A recepcionista procura data e hora disponível mais próxima na agenda do médico e marca as consultas. Posteriormente o paciente realiza a consulta, e nela o médico pode prescrever medicações e exames, caso necessário”.<br/>
+ Yago e Guilherme -> Responsáveis <br/>
 * Diagrama de Classes com Exemplos;
 * Diagrama de Objetos com Exemplos;
