@@ -97,9 +97,14 @@ E por fim o **Pacote**: uma forma UML na qual colocar diferentes elementos em gr
 
 </div>
 
-Vamos criar um cenário de exemplo para vermos a notação de um diagrama de caso de uso:
+Viu como não é tão difícil como parece? Com todas essas informações agora qualquer um pode montar seu próprio diagrama! Eles de princípio são bem simples, a única coisa que pode deixá-lo mias complicado é a complexidade do seu próprio sistema, ou seja, depende de você.<br/>
+Esse diagrama (que encontrei no site da lucid), achei bem interessante, vou coloca-lo aqui como um exemplo de um diagrama já construído:
+<div align="center">
 
-“A clínica médica Saúde Perfeita precisa de um sistema de agendamento de consultas e exames. Um paciente entra em contato com a clínica para marcar consultas visando realizar um check-up anual com seu médico de preferência. A recepcionista procura data e hora disponível mais próxima na agenda do médico e marca as consultas. Posteriormente o paciente realiza a consulta, e nela o médico pode prescrever medicações e exames, caso necessário”.<br/>
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/exemplo%20caso%20de%20uso.PNG)<br/>
+
+</div>
+
 
  Responsáveis: [Yago Alves da Silva](https://github.com/Yago-Captain)😎 e [Guilherme Marinho](https://github.com/GuilherAndrad) <br/>
 * Diagrama de Classes com Exemplos;
