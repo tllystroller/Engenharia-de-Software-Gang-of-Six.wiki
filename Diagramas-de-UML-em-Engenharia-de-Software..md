@@ -108,7 +108,7 @@ Esse diagrama (que encontrei no site da lucid), achei bem interessante, vou colo
 Imagem extraída do lucid e editada por:Yago<br/>
 </div><br/>
 
-
- Responsáveis: [Yago Alves da Silva](https://github.com/Yago-Captain)😎 e [Guilherme Marinho](https://github.com/GuilherAndrad) <br/>
+Fontes:*Devmedia>Engenharia de Software> O que é UML e Diagramas de Caso de Uso*/*Lucidchart> Por que usar um diagrama UML?*<br/>
+Responsáveis: [Yago Alves da Silva](https://github.com/Yago-Captain)😎 e [Guilherme Marinho](https://github.com/GuilherAndrad) <br/>
 * Diagrama de Classes com Exemplos;
 * Diagrama de Objetos com Exemplos;
