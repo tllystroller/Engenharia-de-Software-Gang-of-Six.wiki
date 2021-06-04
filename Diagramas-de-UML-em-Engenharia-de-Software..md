@@ -32,7 +32,7 @@ Aluno: [Tallys dos Santos](https://github.com/tllystroller)
  **Diagramas** 
 * Casos de Uso com Exemplos;
 
-Esse diagrama documenta o que o sistema faz (do ponto de vista do usuário). Ele mostra as principais funções do sistema e as ações dessas funcionalidades com os usuários do mesmo sistema. Para criar, um conjunto de símbolos e conectores especializados serão criados. Nesse diagrama não nos aprofundamos em detalhes técnicos que dizem como o sistema faz. Um bom diagrama de caso de uso ajuda sua equipe a representar e discutir:<br/>
+Esse diagrama documenta o que o sistema faz (do ponto de vista do usuário). Ele mostra as principais funções do sistema e as ações dessas funcionalidades com os usuários do mesmo sistema. Onde um conjunto de símbolos e conectores especializados precisam ser criados. Nesse diagrama não nos aprofundamos em detalhes técnicos que dizem como o sistema faz. Um bom diagrama de caso de uso ajuda sua equipe a representar e discutir:<br/>
 Ele mostra de extrema importância em casos como:
 * Cenários em que o sistema ou aplicativo interage com pessoas, organizações ou sistemas externos;
 * Metas que o sistema ou aplicativo ajuda essas entidades (conhecidas como atores) a atingir;
