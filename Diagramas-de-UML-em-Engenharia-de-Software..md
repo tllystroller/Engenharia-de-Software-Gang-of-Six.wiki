@@ -77,6 +77,11 @@ Ainda não é o fim, mas estamos quase lá! essa é a famosa cereja do bolo. Est
 </div>
 
 **Associações**: uma linha entre atores e casos de uso. Nos diagramas complexos, é importante saber quais atores estão associados a quais casos de uso.<br/>
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/associacao.png)<br/>
+
+</div>
 
 **Caixa de limite do sistema**: caixa que define um escopo do sistema para os casos de uso. Todos os casos de uso fora da caixa são considerados fora do escopo do sistema. <br/>
 <div align="center">
