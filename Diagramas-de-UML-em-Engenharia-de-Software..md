@@ -32,7 +32,8 @@ Aluno: [Tallys dos Santos](https://github.com/tllystroller)
  **Diagramas** 
 * Casos de Uso com Exemplos;
 
-Esse diagrama documenta o que o sistema faz do ponto de vista do usuário. Em outras palavras, ele descreve as principais funcionalidades do sistema e a interação dessas funcionalidades com os usuários do mesmo sistema. Nesse diagrama não nos aprofundamos em detalhes técnicos que dizem como o sistema faz.
+Esse diagrama documenta o que o sistema faz do ponto de vista do usuário. Em outras palavras, ele descreve as principais funcionalidades do sistema e a interação dessas funcionalidades com os usuários do mesmo sistema. Nesse diagrama não nos aprofundamos em detalhes técnicos que dizem como o sistema faz.<br/>
+
 Este artefato é comumente derivado da especificação de requisitos, que por sua vez não faz parte da UML. Pode ser utilizado também para criar o documento de requisitos.<br/>
 Diagramas de Casos de Uso são compostos basicamente por quatro partes:
 * Cenário: Sequência de eventos que acontecem quando um usuário interage com o sistema;
