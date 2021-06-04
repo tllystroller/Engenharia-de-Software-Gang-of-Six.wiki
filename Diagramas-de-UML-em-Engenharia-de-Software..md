@@ -104,6 +104,9 @@ Esse diagrama (que encontrei no site da lucid), achei bem interessante, vou colo
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/exemplo%20caso%20de%20uso.PNG)<br/>
 
 </div>
+<div align="center">
+Imagem extraída do lucid e editada por:Yago<br/>
+</div><br/>
 
 
  Responsáveis: [Yago Alves da Silva](https://github.com/Yago-Captain)😎 e [Guilherme Marinho](https://github.com/GuilherAndrad) <br/>
