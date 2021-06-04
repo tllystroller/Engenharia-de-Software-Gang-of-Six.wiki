@@ -42,6 +42,6 @@ Diagramas de Casos de Uso são compostos basicamente por quatro partes:
 Vamos criar um cenário de exemplo para vermos a notação de um diagrama de caso de uso:
 
 “A clínica médica Saúde Perfeita precisa de um sistema de agendamento de consultas e exames. Um paciente entra em contato com a clínica para marcar consultas visando realizar um check-up anual com seu médico de preferência. A recepcionista procura data e hora disponível mais próxima na agenda do médico e marca as consultas. Posteriormente o paciente realiza a consulta, e nela o médico pode prescrever medicações e exames, caso necessário”.<br/>
- Yago e Guilherme -> Responsáveis <br/>
+ Responsáveis: [Yago Alves da Silva](https://github.com/Yago-Captain)😎 e [Guilherme Marinho](https://github.com/GuilherAndrad) <br/>
 * Diagrama de Classes com Exemplos;
 * Diagrama de Objetos com Exemplos;
