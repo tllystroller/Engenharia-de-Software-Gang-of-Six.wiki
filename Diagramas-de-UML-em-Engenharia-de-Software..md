@@ -68,6 +68,7 @@ Ainda não é o fim, mas estamos quase lá! essa é a famosa cereja do bolo. Est
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/caso%20de%20uso.png)<br/>
 
 </div>
+
 **Atores**: bonecos palito, representando as pessoas que realmente implementam os casos de uso.<br/>
 <div align="center">
 
