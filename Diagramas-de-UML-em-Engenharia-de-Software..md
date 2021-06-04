@@ -63,14 +63,33 @@ Imagem extraída do creately<br/>
 
 Ainda não é o fim, mas estamos quase lá! essa é a famosa cereja do bolo. Estamos falando dos símbolos  e notação do diagrama de caso de uso. Onde essa notação é bastante objetiva e também não envolve a mesma quantidade de símbolos de outros diagramas UML. Vou tentar deixar todas essas notações o mais claro possível, começando por:<br/>
 **Caso de uso**: formato oval na horizontal e que representam os diferentes usos que um usuário pode ter.<br/>
+<div align="center">
 
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/caso%20de%20uso.png)<br/>
+
+</div>
 **Atores**: bonecos palito, representando as pessoas que realmente implementam os casos de uso.<br/>
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/ator.png)<br/>
+
+</div>
 
 **Associações**: uma linha entre atores e casos de uso. Nos diagramas complexos, é importante saber quais atores estão associados a quais casos de uso.<br/>
 
 **Caixa de limite do sistema**: caixa que define um escopo do sistema para os casos de uso. Todos os casos de uso fora da caixa são considerados fora do escopo do sistema. <br/>
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/sistema.png)<br/>
+
+</div>
 
 E por fim o **Pacote**: uma forma UML na qual colocar diferentes elementos em grupos. Assim como no diagrama de componentes, esses agrupamentos são representados como pastas de arquivos.<br/>
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/pacote.png)<br/>
+
+</div>
 
 Vamos criar um cenário de exemplo para vermos a notação de um diagrama de caso de uso:
 
