@@ -96,7 +96,7 @@ E por fim o **Pacote**: uma forma UML na qual colocar diferentes elementos em gr
 
 </div>
 
-Viu como não é tão difícil como parece? Com todas essas informações agora qualquer um pode montar seu próprio diagrama! Eles de princípio são bem simples, a única coisa que pode deixá-lo mias complicado é a complexidade do seu próprio sistema, ou seja, depende de você.<br/>
+Viu como não é tão difícil como parece? Com todas essas informações agora qualquer um pode montar seu próprio diagrama! Eles de princípio são bem simples, a única coisa que pode deixá-lo mais complicado é a complexidade do seu próprio sistema, ou seja, depende de você.<br/>
 Esse diagrama (que encontrei no site da lucid), achei bem interessante, vou coloca-lo aqui como um exemplo de um diagrama já construído:
 <div align="center">
 
