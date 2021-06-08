@@ -211,7 +211,7 @@ Um diagrama de classe pode mostrar os relacionamentos entre cada objeto em um si
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/hotel.png)<br/>
-
+Imagem extraída de:https://www.lucidchart.com/
 </div>
 
 **Diagrama de classe para um sistema de Caixa eletrônico**
@@ -221,7 +221,9 @@ Caixas eletrônicos são simples apenas por fora: embora os clientes precisem ap
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/caixa.png)<br/>
-
+Imagem extraída de:https://www.lucidchart.com/
 </div>
+Fontes:https://www.lucidchart.com/<br/>
+Responsável: [Adriano Machado](https://github.com/Adriano888)
 
 <h2>Diagrama de Objetos com Exemplos<h2/>
