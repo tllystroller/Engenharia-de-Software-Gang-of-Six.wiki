@@ -153,7 +153,7 @@ Há dois escopos para membros: **classificadores e instâncias.**
 <h3>Componentes adicionais de Diagramas de Classe<h3/>
 Dependendo do contexto, as classes em um diagrama de classes podem representar os principais objetos, interações no aplicativo ou classes a serem programadas. Para responder à pergunta “o que é um diagrama de classes em UML?”, você deve primeiro entender sua composição básica.
 
-* **<h3>Classes:** Um template para a criação de objetos e implementação de comportamento em um sistema. Em UML, uma classe representa um objeto ou um conjunto de objetos que compartilham uma estrutura e comportamento comum. São representadas por um retângulo que inclui linhas do nome da classe, seus atributos e suas operações. Ao desenhar uma classe em um diagrama de classes, somente a primeira linha deve ser preenchida - as outras são opcionais caso queira fornecer mais detalhes.
+* **Classes:** Um template para a criação de objetos e implementação de comportamento em um sistema. Em UML, uma classe representa um objeto ou um conjunto de objetos que compartilham uma estrutura e comportamento comum. São representadas por um retângulo que inclui linhas do nome da classe, seus atributos e suas operações. Ao desenhar uma classe em um diagrama de classes, somente a primeira linha deve ser preenchida - as outras são opcionais caso queira fornecer mais detalhes.
 
 **Nome:** A primeira linha em uma forma de classe.
 
@@ -161,7 +161,24 @@ Dependendo do contexto, as classes em um diagrama de classes podem representar o
 
 **Métodos:** A terceira linha em uma forma de classe. Também conhecidos como operações, métodos são exibidos em forma de listas, com dada operação representada em sua própria linha.
 
-* <h3>Sinais:<h3/> Símbolos que representam comunicações unidirecionais e assíncronas entre objetos ativos.
+* **Sinais:** Símbolos que representam comunicações unidirecionais e assíncronas entre objetos ativos.
+
+* **Tipo de dados:** Classificadores que definem valores de dados. Os tipos de dados podem modelar tipos primitivos e também enumerações.
+* **Pacote:** Formas projetadas para organizar classificadores relacionados em um diagrama. São simbolizados por uma grande forma de retângulo com abas.
+* **Interfaces:** Uma coleção de assinaturas de operações e/ou definições de atributos que definem um conjunto coeso de comportamentos. Interfaces são semelhantes às classes, exceto que uma classe pode ter uma instância de seu tipo, e uma interface deve ter pelo menos uma classe para implementá-la.
+* **Enumerações:** Representações de tipos de dados definidos pelo usuário. Uma enumeração inclui grupos de identificadores que representam os valores da enumeração.
+* **Objetos:** Instâncias de uma classe ou classes. Objetos podem ser adicionados a um diagrama de classes para representar instâncias concretas ou prototípicas.
+* **Artefatos:** Elementos de modelo que representam as entidades concretas em um sistema de software, tais como documentos, bancos de dados, arquivos executáveis, componentes de software etc.
+
+<h3>Interações<h3/>
+
+O termo ”interações” refere-se às diversas relações e ligações que podem existir em diagramas de classes e objetos. Algumas das interações mais comuns incluem:
+
+* **Hereditariedade:** Também conhecida como generalização, é o processo de um secundário, ou subclasse, assumindo a funcionalidade de um primário, ou superclasse. É simbolizada por uma linha conectada reta com uma ponta de seta fechada apontando para a superclasse.
+
+
+
+
 
 
 
