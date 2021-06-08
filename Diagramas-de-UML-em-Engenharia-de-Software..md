@@ -129,7 +129,8 @@ Diagramas de classes oferecem uma série de benefícios para qualquer organizaç
 
 <h3>Componentes básicos de um Diagrama de Classes<h3/>
 O Diagrama de Classe padrão é composto de três partes:<br/>
-__Parte superior__ Contém o nome da classe. Esta parte é sempre necessária, seja falando do classificador ou de um objeto.<br/>
+
+**Parte superior** Contém o nome da classe. Esta parte é sempre necessária, seja falando do classificador ou de um objeto.<br/>
 **Parte do meio** Contém os atributos da classe. Use esta parte para descrever as qualidades da classe. É necessário somente quando se descreve uma instância específica de uma classe.<br/>
 **Parte inferior** Inclui as operações da classe (métodos). Exibido em formato de lista, cada operação ocupa sua própria linha. As operações descrevem como uma classe interage com dados.
 
