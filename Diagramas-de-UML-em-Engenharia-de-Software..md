@@ -134,4 +134,35 @@ O Diagrama de Classe padrão é composto de três partes:<br/>
 **Parte do meio** Contém os atributos da classe. Use esta parte para descrever as qualidades da classe. É necessário somente quando se descreve uma instância específica de uma classe.<br/>
 **Parte inferior** Inclui as operações da classe (métodos). Exibido em formato de lista, cada operação ocupa sua própria linha. As operações descrevem como uma classe interage com dados.
 
+<h3>Modificadores de acesso de membro<h3/>
+
+Todas as classes têm diferentes níveis de acesso, dependendo do modificador de acesso (visibilidade). Veja os níveis de acesso com seus símbolos correspondentes:
+* Público (+)
+* Privado (-)
+* Protegido (#)
+* Pacote (~)
+* Derivado (/)
+* Estático (sublinhado)
+
+<h3>Escopos para membros<h3/>
+
+Há dois escopos para membros: **classificadores e instâncias.**
+
+**Classificadores** são membros estáticos, enquanto **instâncias** são as instâncias específicas da classe. Se você estiver familiarizado com a teoria OO básica, isso não será difícil de entender.
+
+<h3>Componentes adicionais de Diagramas de Classe<h3/>
+Dependendo do contexto, as classes em um diagrama de classes podem representar os principais objetos, interações no aplicativo ou classes a serem programadas. Para responder à pergunta “o que é um diagrama de classes em UML?”, você deve primeiro entender sua composição básica.
+
+* **<h3>Classes:** Um template para a criação de objetos e implementação de comportamento em um sistema. Em UML, uma classe representa um objeto ou um conjunto de objetos que compartilham uma estrutura e comportamento comum. São representadas por um retângulo que inclui linhas do nome da classe, seus atributos e suas operações. Ao desenhar uma classe em um diagrama de classes, somente a primeira linha deve ser preenchida - as outras são opcionais caso queira fornecer mais detalhes.
+
+**Nome:** A primeira linha em uma forma de classe.
+
+**Atributos:** A segunda linha em uma forma de classe. Cada atributo da classe é exibido em uma linha separada.
+
+**Métodos:** A terceira linha em uma forma de classe. Também conhecidos como operações, métodos são exibidos em forma de listas, com dada operação representada em sua própria linha.
+
+* <h3>Sinais:<h3/> Símbolos que representam comunicações unidirecionais e assíncronas entre objetos ativos.
+
+
+
 <h2>Diagrama de Objetos com Exemplos<h2/>
