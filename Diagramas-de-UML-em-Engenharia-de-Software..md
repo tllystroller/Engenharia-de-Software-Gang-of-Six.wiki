@@ -216,7 +216,7 @@ Imagem extraída de:https://www.lucidchart.com/
 
 **Diagrama de classe para um sistema de Caixa eletrônico**
 
-Caixas eletrônicos são simples apenas por fora: embora os clientes precisem apenas pressionar alguns botões para receber seu dinheiro, existem muitas camadas de segurança que um caixa eletrônico seguro e eficaz deve satisfazer para evitar fraude e oferecer valor aos clientes do banco. As diversas partes humanas e inertes de um sistema de caixa eletrônico são ilustradas por este diagrama de fácil leitura — cada classe tem seu título, e seus atributos estão listados abaixo. 
+Caixas eletrônicos são simples apenas por fora: embora os clientes precisem apenas pressionar alguns botões para receber seu dinheiro, existem muitas camadas de segurança que um caixa eletrônico seguro e eficaz deve satisfazer para evitar fraude e oferecer valor aos clientes do banco. As diversas partes humanas e inertes de um sistema de caixa eletrônico são ilustradas por este diagrama de fácil leitura - cada classe tem seu título, e seus atributos estão listados abaixo. 
 
 <div align="center">
 
