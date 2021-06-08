@@ -191,9 +191,14 @@ Neste exemplo, o objeto “Carro” herdaria todos os atributos (velocidade, qua
 
 </div>
 
-No exemplo acima, a classe Carro e a classe RoadTrip (passeio) estão inter-relacionadas. Em uma extremidade da linha, o Carro assume a associação de “assignedCar” (carro atribuído) com o valor multiplicidade de 0..1, portanto, quando a instância de RoadTrip existe, pode ter uma instância de Carro associada a ela ou nenhum Carro associado a ela. Neste caso, uma classe separada de Caravana, com valor multiplicidade de 0..* é necessária para demonstrar que uma RoadTrip pode ter múltiplas instâncias de Carros associadas a ela. Já que uma instância Carro pode ter múltiplas associações “getRoadTrip” (obter passeio) — ou seja, um carro pode fazer diversos passeios —, o valor multiplicidade é 0..*
+No exemplo acima, a classe Carro e a classe RoadTrip (passeio) estão inter-relacionadas. Em uma extremidade da linha, o Carro assume a associação de “assignedCar” (carro atribuído) com o valor multiplicidade de 0..1, portanto, quando a instância de RoadTrip existe, pode ter uma instância de Carro associada a ela ou nenhum Carro associado a ela. Neste caso, uma classe separada de Caravana, com valor multiplicidade de 0..* é necessária para demonstrar que uma RoadTrip pode ter múltiplas instâncias de Carros associadas a ela. Já que uma instância Carro pode ter múltiplas associações “getRoadTrip” (obter passeio) - ou seja, um carro pode fazer diversos passeios -, o valor multiplicidade é 0..*
 
+* **Associação Unidirecional:** Uma relação um pouco menos comum entre duas classes. Uma classe tem conhecimento da outra e interage com ela. A associação unidirecional é modelada por uma linha reta de ligação com uma ponta de seta aberta da classe conhecimento à classe conhecida.
 
+<div align="center">
 
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/unidirecional.png)<br/>
+
+</div>
 
 <h2>Diagrama de Objetos com Exemplos<h2/>
