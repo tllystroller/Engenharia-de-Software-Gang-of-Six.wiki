@@ -180,7 +180,13 @@ O termo ”interações” refere-se às diversas relações e ligações que po
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/hereditariedade.png)<br/>
 
+</div>
 
+* **Associação bidirecional:** a relação padrão entre duas classes. Ambas as classes estão cientes uma da outra e de sua relação entre si. Essa associação é representada por uma linha reta entre duas classes.
+
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/bidirecional.png)<br/>
 
 
 
