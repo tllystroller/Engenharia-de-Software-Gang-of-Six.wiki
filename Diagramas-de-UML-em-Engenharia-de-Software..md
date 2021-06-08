@@ -223,7 +223,7 @@ Caixas eletrônicos são simples apenas por fora: embora os clientes precisem ap
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/caixa.png)<br/>
 Imagem extraída de:https://www.lucidchart.com/
 </div>
-Fontes:https://www.lucidchart.com/<br/>
+Fontes:https://www.lucidchart.com/
 
 Responsável:[Adriano Machado](https://github.com/Adriano888)
 
