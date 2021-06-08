@@ -224,6 +224,6 @@ Caixas eletrônicos são simples apenas por fora: embora os clientes precisem ap
 Imagem extraída de:https://www.lucidchart.com/
 </div>
 Fontes:https://www.lucidchart.com/<br/>
-Responsável: [Adriano Machado](https://github.com/Adriano888)
+Responsável:[Adriano Machado](https://github.com/Adriano888)
 
 <h2>Diagrama de Objetos com Exemplos<h2/>
