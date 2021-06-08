@@ -179,7 +179,7 @@ O termo ”interações” refere-se às diversas relações e ligações que po
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/hereditariedade.png)<br/>
-
+Imagem extraída de:https://www.lucidchart.com/
 </div>
 Neste exemplo, o objeto “Carro” herdaria todos os atributos (velocidade, quantidade de passageiros, combustível) e métodos (andar(), parar(), mudar de direção()) da classe primária (“Veículo”), além de atributos específicos (modelo e tipo, quantidade de portas, fabricante do automóvel) e dos métodos de sua própria classe (rádio(), limpador de para-brisa(), ar condicionado/aquecedor()). A herança é exibida no diagrama de classes por meio de uma linha sólida com uma seta fechada e vazada.
 
@@ -188,7 +188,7 @@ Neste exemplo, o objeto “Carro” herdaria todos os atributos (velocidade, qua
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/bidirecional.png)<br/>
-
+Imagem extraída de:https://www.lucidchart.com/
 </div>
 
 No exemplo acima, a classe Carro e a classe RoadTrip (passeio) estão inter-relacionadas. Em uma extremidade da linha, o Carro assume a associação de “assignedCar” (carro atribuído) com o valor multiplicidade de 0..1, portanto, quando a instância de RoadTrip existe, pode ter uma instância de Carro associada a ela ou nenhum Carro associado a ela. Neste caso, uma classe separada de Caravana, com valor multiplicidade de 0..* é necessária para demonstrar que uma RoadTrip pode ter múltiplas instâncias de Carros associadas a ela. Já que uma instância Carro pode ter múltiplas associações “getRoadTrip” (obter passeio) - ou seja, um carro pode fazer diversos passeios -, o valor multiplicidade é 0..*
@@ -198,7 +198,7 @@ No exemplo acima, a classe Carro e a classe RoadTrip (passeio) estão inter-rela
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/unidirecional.png)<br/>
-
+Imagem extraída de:https://www.lucidchart.com/
 </div>
 Por exemplo, em seu passeio pelo estado do Arizona você pode passar por um radar de velocidade onde uma câmera registra sua atividade de condução, mas você só saberá quando receber a notificação pelo correio. Não é desenhado na imagem mas, neste caso, o valor multiplicidade seria 0..*, dependendo de quantas vezes você conduz o carro pela câmera de velocidade.
 
