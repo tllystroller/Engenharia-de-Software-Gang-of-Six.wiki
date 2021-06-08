@@ -30,7 +30,7 @@ Aluno: [Tallys dos Santos](https://github.com/tllystroller)
 ......
 
  **Diagramas** 
-* Casos de Uso com Exemplos;
+<h2>Diagrama de Casos de Uso com Exemplos<h2/>
 
 Esse diagrama documenta o que o sistema faz (do ponto de vista do usuário). Ele mostra as principais funções do sistema e as ações dessas funcionalidades com os usuários do mesmo sistema. Onde um conjunto de símbolos e conectores especializados precisam ser criados. Nesse diagrama não nos aprofundamos em detalhes técnicos. Um bom diagrama de caso de uso ajuda sua equipe a representar e discutir, além de se mostrar de extrema importância em casos como: <br/>
 * Cenários em que o sistema ou aplicativo interage com pessoas, organizações ou sistemas externos;
@@ -112,6 +112,25 @@ Extra: Nesse caso de uso em questão, possui casos de uso fora da caixa, onde s�
 Fontes:*Devmedia>Engenharia de Software> O que é UML e Diagramas de Caso de Uso*/*Lucidchart> Por que usar um diagrama UML?*<br/>
 Responsáveis: [Yago Alves da Silva](https://github.com/Yago-Captain)😎 e [Guilherme Marinho](https://github.com/GuilherAndrad) <br/>
 
-<h2>*Diagrama de Classes com Exemplos;<h2/>
+<h2>Diagrama de Classes com Exemplos<h2/>
 
-* Diagrama de Objetos com Exemplos;
+A Linguagem de modelagem unificada (UML) ajuda você a modelar sistemas de diversas maneiras. Um dos tipos mais populares na UML é o diagrama de classes. Bastante usado por engenheiros de software para documentar arquiteturas de software, os diagramas de classes são um tipo de diagrama da estrutura porque descrevem o que deve estar presente no sistema a ser modelado.
+A UML foi criada como um modelo padronizado para descrever uma abordagem de programação orientada ao objeto. Como as classes são os componentes básicos dos objetos, diagramas de classes são os componentes básicos da UML. Os diversos componentes em um diagrama de classes podem representar as classes que serão realmente programadas, os principais objetos ou as interações entre classes e objetos. 
+A forma de classe em si consiste em um retângulo com três linhas. A linha superior contém o nome da classe, a linha do meio, os atributos da classe e a linha inferior expressa os métodos ou operações que a classe pode utilizar. Classes e subclasses são agrupadas juntas para mostrar a relação estática entre cada objeto.
+
+**Os benefícios de diagramas de Classe**
+Diagramas de classes oferecem uma série de benefícios para qualquer organização. Use diagramas de classes UML para:
+
+* Ilustrar modelos de dados para sistemas de informação, não importa quão simples ou complexo.
+* Entender melhor a visão geral dos esquemas de uma aplicação.
+* Expressar visualmente as necessidades específicas de um sistema e divulgar essas informações por toda a empresa.
+* Criar gráficos detalhados que destacam qualquer código específico necessário para ser programado e implementado na estrutura descrita.
+* Fornecer uma descrição independente de implementação de tipos utilizados em um sistema e passados posteriormente entre seus componentes.
+
+<h3>Componentes básicos de um Diagrama de Classes<h3/>
+O Diagrama de Classe padrão é composto de três partes:<br/>
+__Parte superior__ Contém o nome da classe. Esta parte é sempre necessária, seja falando do classificador ou de um objeto.<br/>
+**Parte do meio** Contém os atributos da classe. Use esta parte para descrever as qualidades da classe. É necessário somente quando se descreve uma instância específica de uma classe.<br/>
+**Parte inferior** Inclui as operações da classe (métodos). Exibido em formato de lista, cada operação ocupa sua própria linha. As operações descrevem como uma classe interage com dados.
+
+<h2>Diagrama de Objetos com Exemplos<h2/>
