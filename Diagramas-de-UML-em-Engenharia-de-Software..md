@@ -205,11 +205,21 @@ Por exemplo, em seu passeio pelo estado do Arizona você pode passar por um rada
 <h3>Exemplos de Diagramas de classes<h3/>
 
 **Diagrama de Classe para um sistema de gestão hoteleira**
+
 Um diagrama de classe pode mostrar os relacionamentos entre cada objeto em um sistema de gestão hoteleira, incluindo informações de hóspedes, as responsabilidades dos funcionários e a ocupação dos quartos. O exemplo abaixo oferece uma visão geral útil do sistema de gestão hoteleira. Clique no template abaixo e comece a criar um diagrama de classe.
+
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/hotel.png)<br/>
 
+</div>
+
+**Diagrama de classe para um sistema de Caixa eletrônico**
+
+Caixas eletrônicos são simples apenas por fora: embora os clientes precisem apenas pressionar alguns botões para receber seu dinheiro, existem muitas camadas de segurança que um caixa eletrônico seguro e eficaz deve satisfazer para evitar fraude e oferecer valor aos clientes do banco. As diversas partes humanas e inertes de um sistema de caixa eletrônico são ilustradas por este diagrama de fácil leitura — cada classe tem seu título, e seus atributos estão listados abaixo. 
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/caixa.png)<br/>
 
 </div>
 <h2>Diagrama de Objetos com Exemplos<h2/>
