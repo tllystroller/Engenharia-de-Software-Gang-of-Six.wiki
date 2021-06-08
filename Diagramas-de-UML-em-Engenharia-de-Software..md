@@ -176,6 +176,10 @@ O termo ”interações” refere-se às diversas relações e ligações que po
 
 * **Hereditariedade:** Também conhecida como generalização, é o processo de um secundário, ou subclasse, assumindo a funcionalidade de um primário, ou superclasse. É simbolizada por uma linha conectada reta com uma ponta de seta fechada apontando para a superclasse.
 
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/hereditariedade.png)<br/>
+
 
 
 
