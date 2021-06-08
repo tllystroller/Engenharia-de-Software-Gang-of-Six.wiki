@@ -111,5 +111,8 @@ Extra: Nesse caso de uso em questão, possui casos de uso fora da caixa, onde s�
 
 Fontes:*Devmedia>Engenharia de Software> O que é UML e Diagramas de Caso de Uso*/*Lucidchart> Por que usar um diagrama UML?*<br/>
 Responsáveis: [Yago Alves da Silva](https://github.com/Yago-Captain)😎 e [Guilherme Marinho](https://github.com/GuilherAndrad) <br/>
-* Diagrama de Classes com Exemplos;
+
+*#Diagrama de Classes com Exemplos;
+***
+
 * Diagrama de Objetos com Exemplos;
