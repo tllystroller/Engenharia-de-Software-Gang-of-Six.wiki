@@ -200,5 +200,16 @@ No exemplo acima, a classe Carro e a classe RoadTrip (passeio) estão inter-rela
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/unidirecional.png)<br/>
 
 </div>
+Por exemplo, em seu passeio pelo estado do Arizona você pode passar por um radar de velocidade onde uma câmera registra sua atividade de condução, mas você só saberá quando receber a notificação pelo correio. Não é desenhado na imagem mas, neste caso, o valor multiplicidade seria 0..*, dependendo de quantas vezes você conduz o carro pela câmera de velocidade.
 
+<h3>Exemplos de Diagramas de classes<h3/>
+
+**Diagrama de Classe para um sistema de gestão hoteleira**
+Um diagrama de classe pode mostrar os relacionamentos entre cada objeto em um sistema de gestão hoteleira, incluindo informações de hóspedes, as responsabilidades dos funcionários e a ocupação dos quartos. O exemplo abaixo oferece uma visão geral útil do sistema de gestão hoteleira. Clique no template abaixo e comece a criar um diagrama de classe.
+<div align="center">
+
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/hotel.png)<br/>
+
+
+</div>
 <h2>Diagrama de Objetos com Exemplos<h2/>
