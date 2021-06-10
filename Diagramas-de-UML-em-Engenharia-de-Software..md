@@ -26,6 +26,7 @@ Como foi possível perceber, a linguagem UML e os seus diagramas são ferramenta
 Aluno: [Tallys dos Santos](https://github.com/tllystroller)
 
 <h4> Exemplos Gerais <h4/>
+**Exemplos de Diagramas:**
 
 * Diagrama de Classes
 
@@ -51,8 +52,9 @@ Aluno: [Tallys dos Santos](https://github.com/tllystroller)
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/inventory-uml-use-case-diagram-template.png)
 
+Fonte: [Modelos e exemplos de diagramas UML](https://www.lucidchart.com/pages/pt/modelos-e-exemplos-de-diagramas-uml/#section_0)
 
-
+Aluno: [Samuel da Silva Moreira](https://github.com/Smk3Br)
 <h2>Diagrama de Casos de Uso com Exemplos<h2/>
 
 Esse diagrama documenta o que o sistema faz (do ponto de vista do usuário). Ele mostra as principais funções do sistema e as ações dessas funcionalidades com os usuários do mesmo sistema. Onde um conjunto de símbolos e conectores especializados precisam ser criados. Nesse diagrama não nos aprofundamos em detalhes técnicos. Um bom diagrama de caso de uso ajuda sua equipe a representar e discutir, além de se mostrar de extrema importância em casos como: <br/>
