@@ -26,22 +26,22 @@ Como foi possível perceber, a linguagem UML e os seus diagramas são ferramenta
 Aluno: [Tallys dos Santos](https://github.com/tllystroller)
 
 <h4> Exemplos Gerais <h4/>
-* Diagrama de Classes *
+* Diagrama de Classes
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/online-shopping-class-diagram-example.png)
 
-* Diagrama de Componentes *
+* Diagrama de Componentes
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/shopping-uml-component-diagram-template.png)
 
-* Diagrama de Objetos *
+* Diagrama de Objetos
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/atm-object-diagram-example.png)
 
-* Diagrama de Atividade *
+* Diagrama de Atividade
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/shopping-uml-activity-diagram-template.png)
 
-* Diagrama de Sequência *
+* Diagrama de Sequência
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/online-shopping-uml-sequence-diagram-template.png)
 
-* Diagrama de Caso de Uso *
+* Diagrama de Caso de Uso
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/inventory-uml-use-case-diagram-template.png)
 
  **Diagramas** 
