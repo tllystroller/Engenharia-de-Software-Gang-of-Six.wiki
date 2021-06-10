@@ -27,7 +27,7 @@ Aluno: [Tallys dos Santos](https://github.com/tllystroller)
 
 <h4> Exemplos Gerais <h4/>
 
-**Exemplos de Diagramas: **
+**Exemplos de Diagramas:**
 
 * Diagrama de Classes
 
