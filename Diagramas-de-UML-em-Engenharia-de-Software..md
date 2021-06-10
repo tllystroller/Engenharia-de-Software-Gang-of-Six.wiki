@@ -26,7 +26,8 @@ Como foi possível perceber, a linguagem UML e os seus diagramas são ferramenta
 Aluno: [Tallys dos Santos](https://github.com/tllystroller)
 
 <h4> Exemplos Gerais <h4/>
-**Exemplos de Diagramas:**
+
+**Exemplos de Diagramas: **
 
 * Diagrama de Classes
 
