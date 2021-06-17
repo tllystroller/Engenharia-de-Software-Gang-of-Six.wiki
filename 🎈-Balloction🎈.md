@@ -1,6 +1,6 @@
 Tema: Internet para todos usando balões.🎈<br/>
 **Sobre🔎**<br/>
->Nosso projeto visa solucionar a grande dificuldade em relação ao acesso à internet de pessoas que vivem em áreas de inviabilidade comercial e geológica.
+
 
 
 
@@ -8,7 +8,7 @@ Tema: Internet para todos usando balões.🎈<br/>
 
 
 **Objetivo💡**<br/>
-
+>Nosso projeto visa solucionar a grande dificuldade em relação ao acesso à internet de pessoas que vivem em áreas de inviabilidade comercial e geológica.
 
 
 
