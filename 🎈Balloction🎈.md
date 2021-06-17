@@ -1,10 +1,6 @@
 Tema: Internet para todos usando balões.🎈<br/>
 **Sobre🔎**<br/>
-
-
-
-
-
+>Balloction é um projeto construído com a colaboração dos alunos integrantes do grupo Gang of Six, onde abordaremos um sério problema em nossa sociedade atual em relação a conectividade na web.
 
 
 **Objetivo💡**<br/>
