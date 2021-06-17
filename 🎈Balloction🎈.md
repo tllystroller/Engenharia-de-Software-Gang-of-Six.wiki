@@ -8,7 +8,7 @@ Tema: Internet para todos usando balões.🎈<br/>
 
 
 **Objetivo💡**<br/>
->Nosso projeto visa solucionar a grande dificuldade em relação ao acesso à internet de pessoas que vivem em áreas de inviabilidade comercial e geológica. E embora pareça que atualmente todos tem um fácil acesso a internet , essa não é a nossa atual realidade.
+>Nosso projeto visa solucionar a grande dificuldade em relação ao acesso à internet de pessoas que vivem em áreas de inviabilidade comercial e geológica. Nos temos uma visão onde qualquer pessoa que queira se conectar possa, através de ferramentas que conectam pessoas umas ás outras. E embora pareça que atualmente todos tem um fácil acesso a internet , essa não é a nossa atual realidade. Nosso objetivo é trazer mais conexão a todos e dessa maneira gerar mais oportunidades a áreas que antes seria improvável. "Problemas complexos exigem soluções ousadas👴".
 
 
 
