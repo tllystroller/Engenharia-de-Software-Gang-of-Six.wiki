@@ -8,7 +8,7 @@
 **Ideia geral💡**<br/>
 > Nosso projeto visa utilizar balões como meio de transmitir sinal de internet a áreas com difícil acesso.
 Porque os balões? 
-Pelo baixo custo de manutenção, alta capacidade de alcance de cobertura, grande adaptabilidade e de fácil expansão. Os balões irão ficar na estratosfera, onde as correntes de ar que os matem em voo são estáveis e não a trafego aéreo.<br/>
+Pelo baixo custo de manutenção, alta capacidade de alcance de cobertura, grande adaptabilidade e de fácil expansão. Os balões irão ficar na estratosfera, onde as correntes de ar que os matem em voo são estáveis e por motivos de segurança também, já que não e possui trafego aéreo.<br/>
  Esses balões são equipados com dispositivos que enviam os sinais de acesso à internet em direção ao solo, como uma torre de celular. Eles possuem um sistema de carregamento a luz solar, onde haverá placas que absorverão a luz do sol proporcionado energia para manter o funcionamento dos sistemas eletrônicos e manter uma carga constante quando não houver luz solar. Resumidamente, ela vai funcionar com uma bateria onde irá carregar durante o dia e será utilizada durante a noite, que é o momento onde não a luz do sol.<br/>
 A pessoa vai se conectar à rede do balão usando uma antena de internet própria para captar o sinal transmitido por ele. O sinal dessa antena vai até a rede do balão, e depois para a internet. Basicamente, uma internet via rádio só que suspensa e com custo extremamente menor.<br/>
 
