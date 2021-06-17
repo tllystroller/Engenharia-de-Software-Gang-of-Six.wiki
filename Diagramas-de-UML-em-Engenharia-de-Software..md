@@ -90,7 +90,7 @@ Ainda não é o fim, mas estamos quase lá! essa é a famosa cereja do bolo. Est
 **Caso de uso**: formato oval na horizontal e que representam os diferentes usos que um usuário pode ter.<br/>
 <div align="center">
 
-![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/caso%20de%20uso.png)<br/>
+![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/caso%20de%20uso01.png)<br/>
 
 </div>
 
