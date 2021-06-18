@@ -23,10 +23,8 @@ A pessoa vai se conectar à rede do balão usando uma antena de internet própri
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/caso%20de%20uso.png)<br/>
-
-<div>
-
-📑**2. Diagrama de Classe**
+<div><br/>
+📑2. Diagrama de Classe
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/clasee.PNG)<br/>
