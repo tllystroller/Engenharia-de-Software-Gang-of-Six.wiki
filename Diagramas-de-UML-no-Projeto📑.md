@@ -1,3 +1,4 @@
+<div align="center">
 <h2> 📑1. Diagrama de Caso de Uso<h2/> <br/>
 
 <div align="center">
