@@ -17,6 +17,7 @@ Na linguagem de modelagem unificada (UML), o diagrama de caso de uso resume os d
 Diagramas de classes estão entre os tipos mais úteis de diagramas UML pois mapeiam de forma clara a estrutura de um determinado sistema ao modelar sua classe, seus atributos, operações e relações entre objetos. No caso do nosso sistema a classe cliente mostra seus atributos e métodos, este por sua vez se relaciona com a classe endereço que de igual forma mostra seus atributos e métodos. A classe cliente se relaciona com a classe conexão. A classe provedor tem dois relacionamentos com a classe cliente: associação e dependência. A classe cliente ainda faz uma especialização aplicando a hereditariedade, atribuindo assim as duas classes: Cliente pessoa física e Cliente pessoa jurídica, também mostrando seus atributos. <br/>
 
 
+
 📑3. Diagrama de Objeto<br/>
 <div align="center">
 
