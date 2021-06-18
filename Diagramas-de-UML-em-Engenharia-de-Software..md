@@ -83,7 +83,9 @@ Como foi citado acima, ele possui uma estrutura/proposta bem eficiente, sendo ba
 
 </div>
 <div align="center">
-Imagem extraída do creately<br/>
+
+Fonte:[Creately](https://creately.com/pt/home/)<br/>
+
 </div><br/>
 
 Ainda não é o fim, mas estamos quase lá! essa é a famosa cereja do bolo. Estamos falando dos símbolos  e notação do diagrama de caso de uso. Onde essa notação é bastante objetiva e também não envolve a mesma quantidade de símbolos de outros diagramas UML. Vou tentar deixar todas essas notações o mais claro possível, começando por:<br/>
@@ -205,7 +207,7 @@ O termo ”interações” refere-se às diversas relações e ligações que po
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/hereditariedade.png)<br/>
-Imagem extraída de:https://www.lucidchart.com/
+Fonte: [Lucidchart](https://www.lucidchart.com/)
 </div>
 Neste exemplo, o objeto “Carro” herdaria todos os atributos (velocidade, quantidade de passageiros, combustível) e métodos (andar(), parar(), mudar de direção()) da classe primária (“Veículo”), além de atributos específicos (modelo e tipo, quantidade de portas, fabricante do automóvel) e dos métodos de sua própria classe (rádio(), limpador de para-brisa(), ar condicionado/aquecedor()). A herança é exibida no diagrama de classes por meio de uma linha sólida com uma seta fechada e vazada.
 
@@ -214,7 +216,7 @@ Neste exemplo, o objeto “Carro” herdaria todos os atributos (velocidade, qua
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/bidirecional.png)<br/>
-Imagem extraída de:https://www.lucidchart.com/
+Fonte: [Lucidchart](https://www.lucidchart.com/)
 </div>
 
 No exemplo acima, a classe Carro e a classe RoadTrip (passeio) estão inter-relacionadas. Em uma extremidade da linha, o Carro assume a associação de “assignedCar” (carro atribuído) com o valor multiplicidade de 0..1, portanto, quando a instância de RoadTrip existe, pode ter uma instância de Carro associada a ela ou nenhum Carro associado a ela. Neste caso, uma classe separada de Caravana, com valor multiplicidade de 0..* é necessária para demonstrar que uma RoadTrip pode ter múltiplas instâncias de Carros associadas a ela. Já que uma instância Carro pode ter múltiplas associações “getRoadTrip” (obter passeio) - ou seja, um carro pode fazer diversos passeios -, o valor multiplicidade é 0..*
@@ -224,7 +226,7 @@ No exemplo acima, a classe Carro e a classe RoadTrip (passeio) estão inter-rela
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/unidirecional.png)<br/>
-Imagem extraída de:https://www.lucidchart.com/
+Fonte: [Lucidchart](https://www.lucidchart.com/)
 </div>
 Por exemplo, em seu passeio pelo estado do Arizona você pode passar por um radar de velocidade onde uma câmera registra sua atividade de condução, mas você só saberá quando receber a notificação pelo correio. Não é desenhado na imagem mas, neste caso, o valor multiplicidade seria 0..*, dependendo de quantas vezes você conduz o carro pela câmera de velocidade.
 
@@ -237,7 +239,7 @@ Um diagrama de classe pode mostrar os relacionamentos entre cada objeto em um si
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/hotel.png)<br/>
-Imagem extraída de:https://www.lucidchart.com/
+Fonte: [Lucidchart](https://www.lucidchart.com/)
 </div>
 
 **Diagrama de classe para um sistema de Caixa eletrônico**
@@ -247,10 +249,62 @@ Caixas eletrônicos são simples apenas por fora: embora os clientes precisem ap
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/caixa.png)<br/>
-Imagem extraída de:https://www.lucidchart.com/
+
+Fonte:[Lucidchart](https://www.lucidchart.com/)
+
 </div>
-Fontes:https://www.lucidchart.com/
+
+Fonte:[Lucidchart](https://www.lucidchart.com/)
 
 Responsável:[Adriano Machado](https://github.com/Adriano888)
 
 <h2>Diagrama de Objetos com Exemplos<h2/>
+
+<h4> Diagrama de objetos o que são ? <h4/>
+ 
+O diagrama de objetos UML representa uma instância específica de um diagrama de classes em um determinado momento. Quando representado visualmente, você verá muitas semelhanças com os diagramas de classes. O diagrama de objetos enfoca as propriedades de um conjunto de objetos e como eles estão relacionados entre si.
+
+<h4> Elementos de diagramas de objetos <h4/>
+
+Diagramas de objetos de certa forma é fácil de se criar: são feitos de objetos, representados por retângulos e ligados entre si por linhas.
+
+<h4> Objetos <h4/>
+
+Os objetos são instancias de uma classe.
+
+<h4> Títulos de classe <h4/>
+
+O título da classe é um atributo específico de uma determinada classe. No diagrama de objetos da árvore genealógica, os títulos das classes incluem o nome, sexo e idade dos membros da família. Você pode listar o título da classe como um item no objeto ou até mesmo as próprias propriedades do objeto (como cor).
+
+<div align="center">
+  
+  ![Object_Diagram](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/Object_Diagram.png) 
+
+_Fonte_ [Lucidchart](https://www.lucidchart.com/pages/pt/o-que-e-diagrama-de-objetos-uml)
+
+</div>
+
+<h4> Atributos de classe <h4/>
+
+Atributos de classe são representados por um retângulo com duas abas que indicam um elemento de software.
+
+<h4> Links <h4/>
+
+Ligações são as linhas que conectam duas formas de um diagrama de objetos, uma a outra. O diagrama de objetos corporativo abaixo mostra como departamentos são ligados no organograma tradicional.
+
+<div align="center">
+  
+  ![Object-Diagram-Example](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/Object-Diagram-Example-3-700x350%402x.png) 
+
+_Fonte_ [Lucidchart](https://www.lucidchart.com/pages/pt/o-que-e-diagrama-de-objetos-uml)
+
+</div>
+
+<h4> Aplicações de diagramas de objetos </h4>
+
+* Examinar uma iteração específica de um sistema geral.
+* Obter uma visão geral de alto nível do sistema que será desenvolvido.
+* Testar um diagrama de classes que você criou para a estrutura global do sistema, usando diagramas de objetos para casos de uso específicos.
+
+_Fonte_ [Lucidchart](https://www.lucidchart.com/pages/pt/o-que-e-diagrama-de-objetos-uml)<br>
+_Responsável:_ [Tallys dos Santos](https://github.com/tllystroller)
