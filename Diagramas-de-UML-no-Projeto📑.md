@@ -23,13 +23,22 @@ Diagramas de classes estão entre os tipos mais úteis de diagramas UML pois map
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/objetoo.jpg)<br/>
 <div>
+Um diagrama de objetos em UML é semelhante ao diagrama de classes porque trata dos atributos de um diagrama de classes e como esses objetos se relacionam entre si. Nesse Exemplo, utilizamos o diagrama de objetos para mostrar a relação entre o Balão, que faz papel de provedor, com o cliente, foi feito de forma simples pra mostrar apenas como se dá a conexão entre provedor e cliente. <br/>
+
+
+
 <h2>📑4. Diagrama de Atividade<h2/><br/>
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/atividade.jpg)<br/>
 <div>
+Diagramas de atividade em UML são importantes subconjuntos de diagramas comportamentais. Aqui foi utilizado para mostrar a sequencia de atividades que mantem o balão, onde a gente checa a integridade inicialmente, para saber se a vida útil do equipamento ainda é válida, caso não seja retornamos o equipamento ao chão, se a vida útil do equipamento ainda não tiver expirado continuamos com o funcionamento, essa checagem é constante. Continuando, em seguida checamos se existe luz solar pra abastecer o equipamento, caso exista o equipamento vai reconhecer automaticamente e recarregar a bateria, assim como utilizar a energia gerada pra manter tudo funcionando, caso não exista luz solar o sistema passa o abastecimento pra bateria, ou seja, tudo vai funcionar com a energia acumulada durante o dia. <br/>
+
+
+
 <h2>📑5. Diagrama de Estado<h2/>
 <div align="center">
 
 ![imagem](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/blob/main/estadoo.jpg)<br/>
 <div>
+Um diagrama de estados é um tipo de diagrama comportamental na Linguagem de modelagem unificada (UML) que mostra transições entre vários objetos. Aqui o utilizamos, também, para mostrar a transição entre provedor (balão) e cliente, além da checagem periódica de integridade. O balão envia o sinal ao cliente, sinal esse que é captado por uma torre compatível, após isso temos a validação na rede, para saber se o cliente em questão pode usar esse sinal e por fim a liberação do sinal caso o cliente esteja validado. <br/>
