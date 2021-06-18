@@ -14,6 +14,13 @@ A pessoa vai se conectar à rede do balão usando uma antena de internet própri
 >Por fim, pensamos em uma sistema de manutenção, para evitar grandes problemas como balões caindo em lugares inapropriados. Pensamos por fazer uma vida útil de sua bateria onde depois que esse tempo chegasse ao fim, ele pararia de receber recarga e o sistema de segurança do balão faria ele cair lentamente, onde seu local de queda seria controlada por um sistema para alterar sua trajetória, e chegando por fim em segurança ao solo, já que todos os balões seriam monitorados a todo o tempo. Esse sistema é mais vantajoso por que podemos recuperar todo o dispositivo sem causar despesas desnecessárias.
 
 
-**Diagramas**<br/>
+📃**Diagramas**📃<br/>
 >Usamos essa linguagem de notação (UML) para modelar e documentar as fases do desenvolvimento do nosso sistema.<br/>
-🌟[Diagramas de UML no Projeto](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/%F0%9F%93%83Diagramas-de-UML-no-Projeto%F0%9F%93%83)
+
+🌟**Diagramas de UML no Projeto**
+
+📑[1. Diagrama de Caso de Uso](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Diagrama-de-Caso-de-Uso)<br/>
+📑[2. Diagrama de Classe](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Diagrama-de-Classe)<br/>
+📑[3. Diagrama de Objeto](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Diagrama-de-Objeto)<br/>
+📑[4. Diagrama de Atividade](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Diagrama-de-Atividade)<br/>
+📑[5. Diagrama de Estado](https://github.com/tllystroller/Engenharia-de-Software-Gang-of-Six/wiki/Diagrama-de-Estado)
